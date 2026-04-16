@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCN Tech Recruiting Guide — Blu Selection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:#0d1f3c;--navy2:#1a3258;--blue:#1e6fd9;--blue-light:#3b8fef;
+  --blue-pale:#e8f1fc;--blue-pale2:#c8d9f0;
+  --bg:#ffffff;--bg2:#f5f8ff;--bg3:#eef4fd;
+  --text:#0d1f3c;--text2:#4a5568;--text3:#718096;
+  --border:#e2eaf6;--border2:#c8d9f0;
+  --green:#0d7a4e;--green-bg:#ecfdf5;--green-border:#a7f3d0;
+  --red:#b91c1c;--red-bg:#fef2f2;--red-border:#fca5a5;
+  --amber:#92400e;--amber-bg:#fffbeb;--amber-border:#fcd34d;
+  --tag-eng-text:#1e3a8a;--tag-eng-bg:#eff6ff;--tag-eng-border:#bfdbfe;
+  --tag-data-text:#065f46;--tag-data-bg:#ecfdf5;--tag-data-border:#a7f3d0;
+  --tag-infra-text:#78350f;--tag-infra-bg:#fffbeb;--tag-infra-border:#fcd34d;
+  --tag-product-text:#6b21a8;--tag-product-bg:#faf5ff;--tag-product-border:#d8b4fe;
+  --tag-design-text:#9d174d;--tag-design-bg:#fdf2f8;--tag-design-border:#f9a8d4;
+  --tag-ai-text:#1e3a8a;--tag-ai-bg:#f0f4ff;--tag-ai-border:#a5b4fc;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.progress-bar{position:fixed;top:0;left:0;height:2.5px;background:var(--blue);z-index:300;transition:width .1s;border-radius:0 2px 2px 0}
+
+/* HEADER */
+header{background:var(--navy);padding:56px 60px 52px;position:relative;overflow:hidden}
+header::after{content:'';position:absolute;right:-80px;top:-80px;width:400px;height:400px;border-radius:50%;background:rgba(30,111,217,.15);pointer-events:none}
+header::before{content:'';position:absolute;left:42%;bottom:-70px;width:280px;height:280px;border-radius:50%;background:rgba(30,111,217,.07);pointer-events:none}
+.header-inner{max-width:1140px;margin:0 auto;position:relative;z-index:1}
+.header-logo{display:flex;align-items:center;gap:10px;margin-bottom:34px}
+.logo-mark{width:34px;height:34px;background:var(--blue);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff;letter-spacing:-1px}
+.logo-text{font-size:13px;font-weight:600;color:rgba(255,255,255,.5);letter-spacing:.03em}
+.header-eyebrow{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-light);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.header-eyebrow::before{content:'';display:inline-block;width:20px;height:1.5px;background:var(--blue-light)}
+h1{font-size:clamp(34px,5vw,60px);font-weight:800;line-height:1.05;letter-spacing:-2px;color:#fff;margin-bottom:16px}
+h1 em{color:var(--blue-light);font-style:normal}
+.header-sub{font-size:15px;color:rgba(255,255,255,.55);max-width:500px;line-height:1.75;font-weight:400}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.nav-inner{max-width:1140px;margin:0 auto;display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.nav-btn{font-family:'Plus Jakarta Sans',sans-serif;font-size:13px;font-weight:600;padding:16px 18px;color:var(--text3);background:none;border:none;cursor:pointer;border-bottom:2px solid transparent;transition:all .18s;white-space:nowrap;letter-spacing:.01em}
+.nav-btn:hover{color:var(--navy)}
+.nav-btn.active{color:var(--blue);border-bottom-color:var(--blue)}
+
+/* MAIN */
+main{max-width:1140px;margin:0 auto;padding:52px 60px 100px}
+.section{display:none;animation:fadeUp .28s ease}
+.section.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.sec-header{margin-bottom:32px}
+.sec-title{font-size:32px;font-weight:800;letter-spacing:-1.2px;color:var(--navy);margin-bottom:6px}
+.sec-desc{font-size:14px;color:var(--text2);max-width:560px;line-height:1.7}
+.subsec{font-size:20px;font-weight:800;color:var(--navy);letter-spacing:-.5px;margin:40px 0 16px}
+.subsec-sm{font-size:16px;font-weight:800;color:var(--navy);letter-spacing:-.3px;margin:28px 0 12px}
+
+/* BANNERS */
+.banner{background:var(--blue-pale);border:1px solid var(--blue-pale2);border-radius:12px;padding:14px 18px;margin-bottom:28px;font-size:13px;color:var(--text2);line-height:1.7}
+.banner strong{color:var(--navy);font-weight:700}
+.warn-banner{background:var(--amber-bg);border:1px solid var(--amber-border);border-radius:12px;padding:14px 18px;font-size:13px;color:var(--text2);line-height:1.65;margin-bottom:24px}
+.warn-banner strong{color:var(--amber);font-weight:700}
+.ai-banner{background:linear-gradient(135deg,#f0f4ff,#f5f8ff);border:1px solid var(--tag-ai-border);border-radius:12px;padding:14px 18px;margin-bottom:28px;font-size:13px;color:var(--text2);line-height:1.7}
+.ai-banner strong{color:var(--tag-ai-text);font-weight:700}
+
+/* SALARY DOWNLOAD */
+.salary-download{background:var(--navy);border-radius:14px;padding:22px 24px;display:flex;align-items:center;gap:20px;margin-bottom:36px}
+.salary-download .sd-icon{width:44px;height:44px;background:rgba(255,255,255,.1);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.salary-download .sd-body{flex:1}
+.salary-download h4{font-size:14px;font-weight:800;color:#fff;margin-bottom:3px}
+.salary-download p{font-size:12px;color:rgba(255,255,255,.5);line-height:1.5}
+.salary-download .sd-btn{flex-shrink:0;background:var(--blue);color:#fff;font-size:12px;font-weight:700;padding:9px 18px;border-radius:8px;border:none;cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif;text-decoration:none;display:flex;align-items:center;gap:6px;transition:background .15s}
+.salary-download .sd-btn:hover{background:var(--blue-light)}
+
+/* FILTERS */
+.filters{display:flex;gap:6px;margin-bottom:22px;flex-wrap:wrap}
+.filter-btn{font-size:12px;font-weight:600;padding:6px 14px;border-radius:100px;border:1.5px solid var(--border2);background:transparent;color:var(--text3);cursor:pointer;transition:all .16s;font-family:'Plus Jakarta Sans',sans-serif;letter-spacing:.02em}
+.filter-btn:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-pale)}
+.filter-btn.active{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* ROLE GRID */
+.roles-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.role-card{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:22px;cursor:pointer;transition:all .2s}
+.role-card:hover{border-color:var(--blue-pale2);box-shadow:0 4px 20px rgba(30,111,217,.08);transform:translateY(-1px)}
+.role-card.open{border-color:var(--blue);box-shadow:0 4px 24px rgba(30,111,217,.1)}
+.card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:11px}
+.card-tag{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;border-radius:100px;border:1px solid}
+.tag-eng{color:var(--tag-eng-text);background:var(--tag-eng-bg);border-color:var(--tag-eng-border)}
+.tag-data{color:var(--tag-data-text);background:var(--tag-data-bg);border-color:var(--tag-data-border)}
+.tag-infra{color:var(--tag-infra-text);background:var(--tag-infra-bg);border-color:var(--tag-infra-border)}
+.tag-product{color:var(--tag-product-text);background:var(--tag-product-bg);border-color:var(--tag-product-border)}
+.tag-design{color:var(--tag-design-text);background:var(--tag-design-bg);border-color:var(--tag-design-border)}
+.tag-ai{color:var(--tag-ai-text);background:var(--tag-ai-bg);border-color:var(--tag-ai-border)}
+.chevron{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--border2);display:flex;align-items:center;justify-content:center;color:var(--text3);font-size:13px;font-weight:700;transition:all .2s;flex-shrink:0}
+.role-card.open .chevron{background:var(--blue);border-color:var(--blue);color:#fff;transform:rotate(45deg)}
+.card-title{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:-.4px;margin-bottom:3px}
+.card-sal{font-size:11px;color:var(--text3);margin-bottom:7px;font-weight:500}
+.card-sal .sal-source{font-size:10px;color:var(--blue);font-weight:600;margin-left:4px}
+.card-desc{font-size:13px;color:var(--text2);line-height:1.55;margin-bottom:11px}
+.card-pills{display:flex;flex-wrap:wrap;gap:4px}
+.pill{font-size:11px;padding:3px 8px;border-radius:6px;background:var(--bg2);color:var(--text2);border:1px solid var(--border);font-weight:500}
+
+/* DETAIL */
+.card-detail{display:none;margin-top:18px;padding-top:18px;border-top:1px solid var(--border)}
+.role-card.open .card-detail{display:block}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.detail-box{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:13px 15px}
+.detail-box.full{grid-column:1/-1;background:var(--blue-pale);border-color:var(--blue-pale2)}
+.detail-box h4{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:7px}
+.detail-box.full h4{color:var(--navy2)}
+.detail-box p,.detail-box ul{font-size:12px;color:var(--text2);line-height:1.65}
+.detail-box ul{padding-left:15px}
+.detail-box ul li{margin-bottom:2px}
+.detail-box ul li::marker{color:var(--blue)}
+.flags-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.flag-box{border-radius:10px;padding:13px 15px}
+.flag-green{background:var(--green-bg);border:1px solid var(--green-border)}
+.flag-red{background:var(--red-bg);border:1px solid var(--red-border)}
+.flag-box h4{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:7px}
+.flag-green h4{color:var(--green)}
+.flag-red h4{color:var(--red)}
+.flag-box ul{font-size:12px;color:var(--text2);line-height:1.75;padding-left:14px}
+.flag-green ul li::marker{color:var(--green)}
+.flag-red ul li::marker{color:var(--red)}
+
+/* SALARY TABLE */
+.sal-table-wrap{overflow-x:auto;margin-bottom:28px}
+.sal-table{width:100%;border-collapse:collapse;border:1.5px solid var(--border);border-radius:12px;overflow:hidden;min-width:520px}
+.sal-table th{background:var(--navy);color:rgba(255,255,255,.55);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:11px 16px;text-align:left}
+.sal-table td{padding:11px 16px;font-size:13px;color:var(--text2);border-bottom:1px solid var(--border)}
+.sal-table tr:last-child td{border-bottom:none}
+.sal-table tr:hover td{background:var(--bg2)}
+.sal-table .role-name{font-weight:600;color:var(--navy)}
+.sal-table .sal-val{font-weight:700;color:var(--blue);white-space:nowrap}
+.sal-table .sal-na{color:var(--text3);font-style:italic}
+
+/* LEVELS */
+.levels-table{border:1.5px solid var(--border);border-radius:16px;overflow:hidden;margin-bottom:28px}
+.lvl-header{display:grid;grid-template-columns:130px 1fr 1fr 110px;padding:12px 20px;background:var(--navy);font-size:10px;font-weight:700;color:rgba(255,255,255,.4);letter-spacing:.12em;text-transform:uppercase;gap:16px}
+.lvl-row{display:grid;grid-template-columns:130px 1fr 1fr 110px;padding:17px 20px;gap:16px;border-bottom:1px solid var(--border);align-items:start;transition:background .15s}
+.lvl-row:last-child{border-bottom:none}
+.lvl-row:hover{background:var(--bg2)}
+.lvl-badge{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700}
+.lvl-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.lvl-row h4{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:3px}
+.lvl-row p{font-size:12px;color:var(--text2);line-height:1.5}
+.lvl-sal{font-size:15px;font-weight:800;color:var(--navy)}
+.lvl-sal span{font-size:11px;color:var(--text3);font-weight:500;display:block}
+.tracks{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.track-box{background:var(--bg2);border:1.5px solid var(--border);border-radius:14px;padding:22px}
+.track-box h3{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:11px}
+.track-path{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:11px}
+.track-node{font-size:11px;padding:4px 10px;border-radius:100px;font-weight:600;border:1.5px solid}
+.t-ic .track-node{background:var(--tag-eng-bg);color:var(--tag-eng-text);border-color:var(--tag-eng-border)}
+.t-mgr .track-node{background:var(--tag-product-bg);color:var(--tag-product-text);border-color:var(--tag-product-border)}
+.track-arrow{color:var(--text3);font-size:11px;font-weight:700}
+.track-box p{font-size:12px;color:var(--text2);line-height:1.65}
+
+/* STACKS */
+.stack-tabs{display:flex;gap:2px;margin-bottom:24px;background:var(--bg2);padding:4px;border-radius:12px;border:1px solid var(--border);width:fit-content;flex-wrap:wrap}
+.stack-tab{font-size:12px;font-weight:600;padding:7px 16px;border-radius:9px;border:none;background:transparent;color:var(--text2);cursor:pointer;font-family:'Plus Jakarta Sans',sans-serif;transition:all .16s}
+.stack-tab.active{background:var(--navy);color:#fff}
+.stack-tab:hover:not(.active){background:var(--border)}
+.stack-panel{display:none}
+.stack-panel.active{display:block;animation:fadeUp .2s ease}
+.stack-category{margin-bottom:28px}
+.stack-cat-title{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.stack-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.stack-card{background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:16px;transition:border-color .15s}
+.stack-card:hover{border-color:var(--blue-pale2)}
+.stack-card h4{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:4px}
+.stack-card p{font-size:11px;color:var(--text2);line-height:1.6;margin-bottom:8px}
+.sig-badge{font-size:10px;font-weight:700;padding:2px 8px;border-radius:100px;letter-spacing:.06em;text-transform:uppercase}
+.sig-high{background:var(--tag-eng-bg);color:var(--tag-eng-text);border:1px solid var(--tag-eng-border)}
+.sig-med{background:var(--tag-infra-bg);color:var(--tag-infra-text);border:1px solid var(--tag-infra-border)}
+.sig-grow{background:var(--tag-product-bg);color:var(--tag-product-text);border:1px solid var(--tag-product-border)}
+.sig-legacy{background:var(--bg2);color:var(--text3);border:1px solid var(--border)}
+
+/* AI SECTION */
+.ai-concept-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-bottom:28px}
+.ai-concept-card{background:#fff;border:1.5px solid var(--tag-ai-border);border-radius:14px;padding:18px}
+.ai-concept-card h4{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.ai-concept-card .ai-tag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:100px;background:var(--tag-ai-bg);color:var(--tag-ai-text);border:1px solid var(--tag-ai-border);display:inline-block;margin-bottom:8px}
+.ai-concept-card p{font-size:12px;color:var(--text2);line-height:1.6}
+.ai-roles-table{border:1.5px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:28px}
+.ai-roles-row{display:grid;grid-template-columns:160px 130px 1fr;padding:13px 18px;border-bottom:1px solid var(--border);gap:14px;align-items:start;transition:background .15s}
+.ai-roles-row:last-child{border-bottom:none}
+.ai-roles-row:hover{background:var(--bg2)}
+.ai-roles-row.header{background:var(--navy);font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.ai-roles-row h4{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:2px}
+.ai-roles-row .vibe{font-size:11px;font-weight:600;padding:3px 9px;border-radius:100px;background:var(--tag-ai-bg);color:var(--tag-ai-text);border:1px solid var(--tag-ai-border);display:inline-block}
+.ai-roles-row p{font-size:12px;color:var(--text2);line-height:1.55}
+.ai-flags{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px}
+.ai-flag-col{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:20px}
+.ai-flag-col.g{border-top:3px solid #10b981}
+.ai-flag-col.r{border-top:3px solid #ef4444}
+.ai-flag-col h3{font-size:14px;font-weight:800;margin-bottom:14px}
+.ai-flag-col.g h3{color:var(--green)}
+.ai-flag-col.r h3{color:var(--red)}
+.ai-flag-col ul{font-size:12px;color:var(--text2);line-height:1.8;padding-left:16px}
+.ai-flag-col.g ul li::marker{color:var(--green)}
+.ai-flag-col.r ul li::marker{color:var(--red)}
+.ai-trap{background:var(--amber-bg);border:1px solid var(--amber-border);border-radius:12px;padding:14px 18px;margin-bottom:20px;font-size:13px;color:var(--text2);line-height:1.65}
+.ai-trap strong{color:var(--amber);font-weight:700}
+
+/* FLAGS SECTION */
+.flags-two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.flags-col{background:#fff;border:1.5px solid var(--border);border-radius:16px;padding:26px}
+.flags-col.g-col{border-top:3px solid #10b981}
+.flags-col.r-col{border-top:3px solid #ef4444}
+.flags-col h3{font-size:16px;font-weight:800;margin-bottom:18px}
+.flags-col.g-col h3{color:var(--green)}
+.flags-col.r-col h3{color:var(--red)}
+.flag-entry{display:flex;gap:11px;padding:11px 0;border-bottom:1px solid var(--border)}
+.flag-entry:last-child{border-bottom:none}
+.flag-dot{width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:2px}
+.g-dot{background:var(--green-bg);color:var(--green);border:1px solid var(--green-border)}
+.r-dot{background:var(--red-bg);color:var(--red);border:1px solid var(--red-border)}
+.flag-entry strong{font-size:12px;font-weight:700;color:var(--navy);display:block;margin-bottom:2px}
+.flag-entry p{font-size:12px;color:var(--text2);line-height:1.55}
+
+/* SAAS */
+.kpi-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:32px}
+.kpi-card{background:var(--navy);border-radius:14px;padding:22px}
+.kpi-lbl{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:6px}
+.kpi-val{font-size:18px;font-weight:800;color:#fff;margin-bottom:5px}
+.kpi-desc{font-size:12px;color:rgba(255,255,255,.5);line-height:1.55}
+.models-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:32px}
+.model-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:20px;transition:all .2s}
+.model-card:hover{border-color:var(--blue-pale2);box-shadow:0 2px 12px rgba(30,111,217,.07)}
+.model-card h3{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:5px}
+.model-example{font-size:11px;padding:3px 9px;border-radius:100px;background:var(--bg2);color:var(--text3);border:1px solid var(--border);display:inline-block;margin-bottom:9px;font-weight:500}
+.model-card p{font-size:12px;color:var(--text2);line-height:1.6}
+.funnel{border:1.5px solid var(--border);border-radius:14px;overflow:hidden;margin-bottom:32px}
+.funnel-row{display:flex;align-items:flex-start;gap:16px;padding:16px 20px;border-bottom:1px solid var(--border);transition:background .15s}
+.funnel-row:last-child{border-bottom:none}
+.funnel-row:hover{background:var(--bg2)}
+.f-num{font-size:22px;font-weight:800;color:var(--border2);min-width:28px;line-height:1;flex-shrink:0}
+.f-body{flex:1}
+.f-label{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:3px}
+.f-desc{font-size:12px;color:var(--text2);line-height:1.55}
+.f-badge{font-size:10px;font-weight:700;padding:3px 9px;border-radius:100px;letter-spacing:.06em;text-transform:uppercase;flex-shrink:0;margin-top:2px;border:1px solid}
+.companies-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.co-card{background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:16px;transition:border-color .15s}
+.co-card:hover{border-color:var(--blue-pale2)}
+.co-tag{font-size:10px;font-weight:700;padding:2px 8px;border-radius:100px;display:inline-block;margin-bottom:7px;border:1px solid}
+.ct-marketplace{color:var(--tag-eng-text);background:var(--tag-eng-bg);border-color:var(--tag-eng-border)}
+.ct-b2b{color:var(--tag-data-text);background:var(--tag-data-bg);border-color:var(--tag-data-border)}
+.ct-b2c{color:var(--tag-design-text);background:var(--tag-design-bg);border-color:var(--tag-design-border)}
+.ct-fintech{color:var(--tag-infra-text);background:var(--tag-infra-bg);border-color:var(--tag-infra-border)}
+.ct-gaming{color:var(--tag-product-text);background:var(--tag-product-bg);border-color:var(--tag-product-border)}
+.ct-data{color:var(--text3);background:var(--bg2);border-color:var(--border)}
+.co-card h4{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.co-card p{font-size:11px;color:var(--text2);line-height:1.55}
+.eu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:4px}
+.eu-card{background:var(--bg2);border:1.5px solid var(--border);border-radius:12px;padding:16px;transition:border-color .15s}
+.eu-card:hover{border-color:var(--blue-pale2)}
+.eu-flag{font-size:18px;margin-bottom:6px;display:block}
+.eu-card h4{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:3px}
+.eu-card .eu-country{font-size:10px;font-weight:700;color:var(--blue);letter-spacing:.06em;text-transform:uppercase;margin-bottom:5px}
+.eu-card p{font-size:11px;color:var(--text2);line-height:1.55}
+
+/* GLOSSARY */
+.glos-search{width:100%;background:#fff;border:1.5px solid var(--border2);border-radius:12px;padding:12px 18px;color:var(--text);font-size:14px;font-family:'Plus Jakarta Sans',sans-serif;outline:none;margin-bottom:20px;transition:border-color .15s}
+.glos-search:focus{border-color:var(--blue)}
+.glos-search::placeholder{color:var(--text3)}
+.glos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.glos-item{background:#fff;border:1.5px solid var(--border);border-radius:12px;padding:15px 17px;transition:border-color .15s}
+.glos-item:hover{border-color:var(--blue-pale2)}
+.glos-item h4{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:4px}
+.glos-item p{font-size:12px;color:var(--text2);line-height:1.6}
+.glos-item.hidden{display:none}
+
+/* FOOTER */
+footer{background:var(--navy);color:rgba(255,255,255,.35);text-align:center;padding:22px;font-size:12px;font-weight:500}
+footer span{color:rgba(255,255,255,.65)}
+
+@media(max-width:900px){
+  header,main{padding-left:20px;padding-right:20px}
+  header{padding-top:36px;padding-bottom:36px}
+  .nav-inner{padding:0 20px}
+  h1{font-size:30px;letter-spacing:-1px}
+  .detail-grid,.flags-grid,.tracks,.flags-two-col,.models-grid,.kpi-row,.ai-flags{grid-template-columns:1fr}
+  .detail-box.full{grid-column:1}
+  .companies-grid,.eu-grid{grid-template-columns:1fr 1fr}
+  .lvl-header,.lvl-row{grid-template-columns:100px 1fr}
+  .lvl-header div:nth-child(3),.lvl-row div:nth-child(3){display:none}
+  .roles-grid{grid-template-columns:1fr}
+  .stack-tabs{overflow-x:auto;width:100%}
+  .ai-roles-row{grid-template-columns:1fr}
+  .salary-download{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progress"></div>
+
+<header>
+  <div class="header-inner">
+    <div class="header-logo">
+      <div class="logo-mark">blu</div>
+      <span class="logo-text">Blu Selection · Internal Handbook</span>
+    </div>
+    <div class="header-eyebrow">Recruiter guide 2026</div>
+    <h1>Tech Recruiting<br><em>Barcelona</em></h1>
+    <p class="header-sub">Everything you need to recruit confidently in BCN's tech ecosystem. Roles, stacks, seniority, salaries, CV signals, SaaS models and the AI era.</p>
+
+  </div>
+</header>
+
+<nav>
+  <div class="nav-inner">
+    <button class="nav-btn active" onclick="showSection('roles',this)">All roles</button>
+    <button class="nav-btn" onclick="showSection('levels',this)">Seniority & salaries</button>
+    <button class="nav-btn" onclick="showSection('stacks',this)">Tech stacks</button>
+    <button class="nav-btn" onclick="showSection('ai',this)">AI & ML</button>
+    <button class="nav-btn" onclick="showSection('flags',this)">CV signals</button>
+    <button class="nav-btn" onclick="showSection('saas',this)">SaaS & models</button>
+    <button class="nav-btn" onclick="showSection('glossary',this)">Glossary</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- ═══ ROLES ═══ -->
+<div class="section active" id="roles">
+  <div class="sec-header">
+    <div class="sec-title">All tech roles</div>
+    <div class="sec-desc">Click any card to expand — day-to-day responsibilities, BCN context, and CV signals. Salaries sourced from Qamyno's 2025 Barcelona Salary Guide.</div>
+  </div>
+  <div class="banner">
+    <strong>Barcelona context:</strong> BCN is Spain's most international tech hub, top-10 in Europe for startup activity. English is the working language at most product companies. Salaries run 8–15% above the Spanish average. The <strong>22@ district in Poblenou</strong> is the geographic heart — Glovo, Typeform, Factorial, King and Wallapop all cluster there.
+  </div>
+
+  <div class="subsec" style="margin-top:0">Where to find tech candidates in BCN</div>
+  <div class="stack-grid" style="margin-bottom:28px">
+    <div class="stack-card">
+      <h4>LinkedIn Recruiter</h4>
+      <p>The primary channel for most tech roles in BCN. Boolean search is powerful — combine skills, companies and locations. InMail response rates are higher when messages are personalised and specific. Senior profiles get a lot of generic outreach; stand out with something concrete.</p>
+      <span class="sig-badge sig-high">Primary channel</span>
+    </div>
+    <div class="stack-card">
+      <h4>GitHub</h4>
+      <p>The best place to evaluate engineering quality before reaching out. Search by language, location and activity. A well-maintained repo with clear commits says more than any CV. Look at contribution history, not just stars — consistency matters more than a one-off project.</p>
+      <span class="sig-badge sig-high">Best for engineers</span>
+    </div>
+    <div class="stack-card">
+      <h4>Stack Overflow</h4>
+      <p>Stack Overflow Jobs (and developer profiles) surfaces engineers who are actively engaged with technical problems. High-reputation profiles signal someone who not only writes code but explains it clearly — a strong indicator of seniority and communication skills.</p>
+      <span class="sig-badge sig-med">Quality signal</span>
+    </div>
+    <div class="stack-card">
+      <h4>Manfred</h4>
+      <p>Spain's premium tech recruitment platform (getmanfred.com). Better quality-to-noise than LinkedIn for senior BCN engineers. Profiles are more honest about salary expectations and motivations. Worth checking before running a full LinkedIn search.</p>
+      <span class="sig-badge sig-high">BCN senior profiles</span>
+    </div>
+    <div class="stack-card">
+      <h4>BCN Engineering Slack</h4>
+      <p>The Barcelona Engineering Slack community is where many senior BCN engineers share jobs, ask questions and discuss the local tech scene. Posting a role here or engaging authentically in discussions reaches profiles that are hard to find on job boards. Ask your network for an invite link.</p>
+      <span class="sig-badge sig-grow">Hidden talent pool</span>
+    </div>
+    <div class="stack-card">
+      <h4>Meetups & communities</h4>
+      <p>BcnJS (frontend), PyBCN (Python), Barcelona Data Science meetup, Big Things conference. Attending or sponsoring these events is one of the most effective ways to build a pipeline of senior profiles who aren't actively looking but are open to the right conversation.</p>
+      <span class="sig-badge sig-grow">Senior pipeline</span>
+    </div>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterRoles('all',this)">All</button>
+    <button class="filter-btn" onclick="filterRoles('eng',this)">Engineering</button>
+    <button class="filter-btn" onclick="filterRoles('data',this)">Data</button>
+    <button class="filter-btn" onclick="filterRoles('infra',this)">Infrastructure</button>
+    <button class="filter-btn" onclick="filterRoles('product',this)">Product</button>
+    <button class="filter-btn" onclick="filterRoles('design',this)">Design</button>
+  </div>
+  <div class="roles-grid">
+
+    <div class="role-card" data-cat="eng">
+      <div class="card-top"><span class="card-tag tag-eng">Engineering</span><div class="chevron">+</div></div>
+      <div class="card-title">Frontend Engineer</div>
+      <div class="card-sal">Junior €35–46k · Mid €46–58k · Senior €58–75k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Builds everything the user sees, touches and clicks. Translates designs into working interfaces.</p>
+      <div class="card-pills"><span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Next.js</span><span class="pill">Vue</span><span class="pill">Angular</span><span class="pill">Tailwind</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Translates Figma designs into code, builds reusable components, optimises load performance (Core Web Vitals), connects the UI to backend APIs, maintains the design system.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>Very high demand across the 22@ district. <strong>React + TypeScript</strong> is the dominant combo at BCN product companies (Typeform, Factorial, Glovo). Vue.js remains common at agencies and some mid-size companies. Angular appears mainly at CaixaBank Tech and corporate environments. English fluency expected. The <strong>BcnJS meetup</strong> is an active sourcing channel for senior profiles.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Portfolio with live, shipped projects</li><li>TypeScript (not just JavaScript)</li><li>Core Web Vitals / Lighthouse awareness</li><li>Open source contributions on GitHub</li><li>Knows Storybook or component library tooling</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Only jQuery or outdated frameworks</li><li>No visible projects or public code</li><li>Can't explain what a Virtual DOM is</li><li>No English if the role requires it</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="eng">
+      <div class="card-top"><span class="card-tag tag-eng">Engineering</span><div class="chevron">+</div></div>
+      <div class="card-title">Backend Engineer</div>
+      <div class="card-sal">Junior €30–45k · Mid €45–65k · Senior €65–85k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Builds server logic, databases and APIs. The invisible engine powering any product.</p>
+      <div class="card-pills"><span class="pill">Python</span><span class="pill">Go</span><span class="pill">Node.js</span><span class="pill">Java</span><span class="pill">PHP</span><span class="pill">SQL</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Designs REST or GraphQL APIs, manages relational and non-relational databases, implements auth and security, scales services to handle more traffic, writes documentation and tests.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p><strong>Python (FastAPI/Django) and Go</strong> dominate at BCN product startups — Glovo's architectural influence made Go more prevalent here than anywhere else in Spain. <strong>PHP with Laravel or Symfony</strong> is far more common in BCN than many assume — many established ecommerce, media and agency-built products run on it. Java Spring at CaixaBank Tech and Sabadell. Node.js popular at full-stack teams. GraphQL used extensively at Typeform.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Experience with PostgreSQL AND a non-relational DB</li><li>Writes unit and integration tests as standard</li><li>Has designed an API used at production scale</li><li>Understands microservices trade-offs</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Uses frameworks without understanding what's underneath</li><li>Doesn't know what a database index is</li><li>"I've never really written tests"</li><li>Only CRUD — no distributed systems awareness</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="eng">
+      <div class="card-top"><span class="card-tag tag-eng">Engineering</span><div class="chevron">+</div></div>
+      <div class="card-title">Full Stack Engineer</div>
+      <div class="card-sal">Junior €30–40k · Mid €35–50k · Senior €50–70k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Does both frontend and backend. The most common first engineering hire at BCN startups.</p>
+      <div class="card-pills"><span class="pill">React</span><span class="pill">Node.js</span><span class="pill">PHP/Laravel</span><span class="pill">Python</span><span class="pill">PostgreSQL</span><span class="pill">Docker</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Builds features end to end — DB schema, API, UI. In small teams this person covers enormous ground. Common stacks: React + Node.js, React + Python, PHP/Laravel + Vue or React.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>The <strong>PHP/React and PHP/Vue</strong> stacks appear very frequently in BCN — many established companies and agencies run Laravel or Symfony backends. Don't dismiss these candidates. Also common: <strong>Node/React</strong> at startups. Best choice for Seed to Series A. Salary runs slightly below specialist roles at the same seniority — factor this into offers. Hire a specialist when the role needs deep expertise in one area.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Has launched a product or worked at a real startup</li><li>Comfortable discussing both frontend AND backend trade-offs</li><li>Knows CI/CD and Docker basics</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Claims Full Stack but clearly only strong in one area</li><li>No shipped, live product in the portfolio</li><li>No awareness of deployment or infrastructure basics</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="eng">
+      <div class="card-top"><span class="card-tag tag-eng">Engineering</span><div class="chevron">+</div></div>
+      <div class="card-title">Mobile Engineer</div>
+      <div class="card-sal">Junior €26–40k · Mid €40–62k · Senior €62–85k</div>
+      <p class="card-desc">Builds iOS and/or Android apps. Flutter is rapidly winning over React Native in the BCN ecosystem.</p>
+      <div class="card-pills"><span class="pill">Flutter</span><span class="pill">Swift</span><span class="pill">Kotlin</span><span class="pill">React Native</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Builds and maintains mobile apps, handles app store releases, implements push notifications, deep linking, manages offline mode and performance optimisation.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>BCN has a strong mobile scene driven by delivery apps, C2C marketplaces and a growing healthtech cluster. Flutter developers are harder to find and increasingly preferred over React Native at most BCN product companies. Revolut's BCN office also actively hires mobile engineers, making it a competitive market for strong profiles.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Live apps downloadable from App Store / Play Store</li><li>Experience with push notifications, deep linking, offline mode</li><li>Knows app lifecycle and background process management</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Only prototype or tutorial apps — nothing shipped</li><li>No understanding of app store review processes</li><li>Claims Flutter but can't explain widget tree basics</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="eng">
+      <div class="card-top"><span class="card-tag tag-eng">Engineering</span><div class="chevron">+</div></div>
+      <div class="card-title">Engineering Manager</div>
+      <div class="card-sal">Mid €65–90k · Senior €90–135k</div>
+      <p class="card-desc">Leads a team of engineers. Focuses on people, process and delivery — not day-to-day coding.</p>
+      <div class="card-pills"><span class="pill">1-on-1s</span><span class="pill">Hiring</span><span class="pill">Agile</span><span class="pill">Technical strategy</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Weekly 1-on-1s, removes team blockers, collaborates on roadmap, hires and evaluates engineers, manages performance and growth plans, shields the team from noise.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>Good EMs are genuinely scarce in BCN — expect 3–4 months to close a strong search. Salaries approach London-lite levels for experienced EMs at scale-ups. The IC-to-Manager transition requires completely different skills — always assess management competencies explicitly, not just technical background. A great engineer ≠ a great manager.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Talks about growing others more than their own technical output</li><li>Has a clear, specific framework for 1-on-1s</li><li>Can describe handling a real underperformance situation</li><li>Treats hiring as a core responsibility</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Moved to management "because I was the best engineer"</li><li>Still primarily talks about their own code contributions</li><li>Vague on conflict resolution — "we just talk it out"</li><li>Has never had a difficult performance conversation</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="data">
+      <div class="card-top"><span class="card-tag tag-data">Data</span><div class="chevron">+</div></div>
+      <div class="card-title">Data Engineer</div>
+      <div class="card-sal">Junior €35–50k · Mid €50–65k · Senior €65–100k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Builds the pipelines that move and transform data. Without them, data scientists have nothing clean to work with.</p>
+      <div class="card-pills"><span class="pill">dbt</span><span class="pill">Airflow</span><span class="pill">BigQuery</span><span class="pill">Spark</span><span class="pill">Kafka</span><span class="pill">SQL</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Ingests data from APIs, databases and event streams, cleans and transforms it, loads it into a data warehouse (BigQuery, Snowflake) for the analytics and data science teams.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>BCN has one of Spain's strongest data engineering ecosystems, concentrated at marketplaces and delivery companies. Most BCN startups run <strong>Python + Airflow + BigQuery.</strong> GCP is notably more popular in BCN than in Madrid — a legacy of how the local ecosystem's architecture evolved. <strong>Strong SQL is non-negotiable</strong> — if it's absent or weak, stop the process.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Production pipelines maintained over months/years — not one-off scripts</li><li>Modern tooling: dbt, Airflow or Prefect, Kafka</li><li>Principled batch vs streaming choices</li><li>Very strong SQL — the absolute foundation</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Only Pandas scripts — no proper pipeline architecture</li><li>Doesn't know what idempotency means in pipelines</li><li>Weak SQL — hard blocker regardless of other skills</li><li>Has never handled data quality monitoring</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="data">
+      <div class="card-top"><span class="card-tag tag-data">Data</span><div class="chevron">+</div></div>
+      <div class="card-title">Data Scientist</div>
+      <div class="card-sal">Junior €38–50k · Mid €50–60k · Senior €60–77k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Uses statistics and ML to find patterns and build models that answer real business questions.</p>
+      <div class="card-pills"><span class="pill">Python</span><span class="pill">scikit-learn</span><span class="pill">SQL</span><span class="pill">PyTorch</span><span class="pill">Stats</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Builds prediction models (churn, fraud, recommendations), designs A/B experiments, communicates findings clearly to product and business stakeholders.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p><strong>UPC and UB</strong> produce strong local talent, and the <strong>Barcelona Supercomputing Centre (BSC)</strong> feeds the ecosystem with top-tier AI research. Many junior DS profiles exist with masters degrees — the real scarcity is seniors with <strong>genuine production ML experience.</strong> Ecommerce personalisation and mobility demand forecasting are the dominant verticals hiring in BCN.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Background in maths, stats, physics or engineering</li><li>Has deployed models to production — not just notebooks</li><li>Can explain complex results to non-technical stakeholders</li><li>Kaggle profile or public projects with real data</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Only academic/notebook experience — nothing in production</li><li>Can't explain model choices — "just used AutoML"</li><li>No understanding of model drift or monitoring</li><li>Weak SQL — data scientists need it too</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="data">
+      <div class="card-top"><span class="card-tag tag-data">Data</span><div class="chevron">+</div></div>
+      <div class="card-title">Data Analyst</div>
+      <div class="card-sal">Junior €33–40k · Mid €40–60k · Senior €60–85k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Turns raw data into dashboards and insights so teams make better decisions faster.</p>
+      <div class="card-pills"><span class="pill">SQL</span><span class="pill">Looker</span><span class="pill">Metabase</span><span class="pill">Tableau</span><span class="pill">Power BI</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Builds and maintains dashboards, answers ad-hoc business questions, defines and tracks key product metrics, analyses conversion funnels and communicates findings company-wide.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p><strong>Looker and Metabase dominate at BCN startups</strong> — Power BI is more common in Madrid's corporate environment but still appears at BCN's traditional companies. Growth analytics roles (funnel analysis, activation, retention) are especially common in BCN's B2C ecosystem. <strong>Strong SQL is the non-negotiable foundation.</strong></p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Very strong SQL — the absolute foundation</li><li>Has built dashboards used company-wide</li><li>Thinks in business terms first, data terms second</li><li>Experience with a modern BI tool: Looker, Metabase or Tableau</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Weak SQL — hard stop regardless of other skills</li><li>Only makes charts — can't interrogate the underlying metrics</li><li>Confuses correlation with causation in analysis</li><li>Has never presented data insights to business stakeholders</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="infra">
+      <div class="card-top"><span class="card-tag tag-infra">Infrastructure</span><div class="chevron">+</div></div>
+      <div class="card-title">DevOps / Platform Engineer</div>
+      <div class="card-sal">Junior €33–45k · Mid €45–60k · Senior €70–90k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Automates cloud infrastructure. Makes code reach production reliably and fast. The scarcest and best-paid profile in BCN.</p>
+      <div class="card-pills"><span class="pill">AWS</span><span class="pill">Kubernetes</span><span class="pill">Terraform</span><span class="pill">Docker</span><span class="pill">CI/CD</span><span class="pill">GCP</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Designs CI/CD pipelines, manages Kubernetes clusters, writes Terraform modules, monitors systems with Datadog/Grafana, responds to and leads production incidents.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>The scarcest and best-paid engineering profile in BCN. AWS dominates (eu-west-1 is the standard region). GCP is more present in BCN than Madrid. Azure is common at corporate clients. Salaries push past €90k for Kubernetes + Terraform + production track record. Expect 2–4 months to close a strong hire — supply is genuinely thin. AWS certifications are actively valued here.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>AWS or GCP certification — genuinely valued in BCN</li><li>Real production Kubernetes experience (not just tutorials)</li><li>Has written Terraform or Pulumi modules in a real project</li><li>Can talk about on-call culture and incident response with specifics</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Only knows Docker — no Kubernetes, no orchestration</li><li>No IaC experience — still clicking through cloud consoles</li><li>Has never been on-call for a production system</li><li>No ownership of a CI/CD pipeline end to end</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="product">
+      <div class="card-top"><span class="card-tag tag-product">Product</span><div class="chevron">+</div></div>
+      <div class="card-title">Product Manager</div>
+      <div class="card-sal">Junior €30–40k · Mid €40–47k · Senior €47–55k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Decides what gets built and why. The voice of the user inside the engineering team.</p>
+      <div class="card-pills"><span class="pill">Roadmap</span><span class="pill">OKRs</span><span class="pill">Analytics</span><span class="pill">Discovery</span><span class="pill">Agile</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Prioritises the backlog, interviews users, writes specs, ships features with design and engineering, measures the impact of every launch and iterates accordingly.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>BCN has better PM talent than most Spanish cities thanks to a decade of mature product companies operating here. Senior PMs are still genuinely scarce — expect 3+ months for a senior search. Many BCN PMs are international, so English as the working language is common. Always ask: <em>"Tell me about a product decision you got wrong and what you learned."</em> Good PMs have a clear, honest answer.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Can name a specific feature with a measurable outcome</li><li>Talks about users and data in equal measure</li><li>Understands enough tech to earn engineers' respect</li><li>Has worked in a real agile team, not just read about it</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Came from consulting with no actual digital product experience</li><li>Defines success as features shipped, not outcomes achieved</li><li>Can't name their biggest product failure and lesson</li><li>Treats engineers as a delivery team, not collaborators</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="product">
+      <div class="card-top"><span class="card-tag tag-product">Security</span><div class="chevron">+</div></div>
+      <div class="card-title">Security Engineer</div>
+      <div class="card-sal">Mid €44–68k · Senior €68–92k</div>
+      <p class="card-desc">Protects systems and data. Finds vulnerabilities before attackers do.</p>
+      <div class="card-pills"><span class="pill">Pen testing</span><span class="pill">SIEM</span><span class="pill">Zero Trust</span><span class="pill">GDPR</span><span class="pill">SOC 2</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Audits systems for vulnerabilities, implements security policies, manages incidents, designs zero-trust architectures, ensures GDPR, SOC 2 and ISO 27001 compliance.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>Increasingly critical at BCN's <strong>B2B SaaS companies</strong> as they sell into enterprise clients. GDPR compliance experience is essential. <strong>Flywire</strong> (fintech, Nasdaq-listed) is a major local hirer. Supply is very thin — expect 2–3 months to close a strong hire and be ready to compete with remote international offers.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>CISSP, CEH or OSCP certification</li><li>Real incident response experience — not theoretical only</li><li>GDPR compliance knowledge</li><li>Bug bounty participation or CTF history</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Only theoretical knowledge — no real incident experience</li><li>Unfamiliar with GDPR implications</li><li>Treats security as a final checklist, not a design principle</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="design">
+      <div class="card-top"><span class="card-tag tag-design">Design</span><div class="chevron">+</div></div>
+      <div class="card-title">Product / UX Designer</div>
+      <div class="card-sal">Junior €30–38k · Mid €38–50k · Senior €50–70k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Designs intuitive, beautiful interfaces. Balances user needs, business goals and technical constraints.</p>
+      <div class="card-pills"><span class="pill">Figma</span><span class="pill">User research</span><span class="pill">Design systems</span><span class="pill">Prototyping</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Creates wireframes and prototypes in Figma, conducts user interviews and usability tests, maintains the design system, collaborates with engineers on implementation and spec handoff.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>BCN has a strong design culture — <strong>Elisava and BAU</strong> are excellent local schools producing solid UX graduates. Critical distinction that trips up many BCN hirings: <em>"graphic designer" ≠ "product designer"</em> — completely different roles and skill sets. Always verify the portfolio shows product work, not just branding. No portfolio = hard stop, no exceptions.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Portfolio with case studies — process and reasoning, not just screens</li><li>Has owned or contributed to a design system</li><li>Works closely with engineers (Figma specs, dev handoff)</li><li>User research is a natural part of every project</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Portfolio is only marketing or brand work — no product design</li><li>"I just thought it looked better" — no reasoning</li><li>Has never conducted a user interview</li><li>No portfolio at all — hard stop</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="role-card" data-cat="eng">
+      <div class="card-top"><span class="card-tag tag-eng">Engineering</span><div class="chevron">+</div></div>
+      <div class="card-title">QA / Test Engineer</div>
+      <div class="card-sal">Junior €25–35k · Mid €35–45k · Senior €45–60k <span class="sal-source">· Qamyno</span></div>
+      <p class="card-desc">Finds bugs before users do. Writes automated tests and champions quality standards across the team.</p>
+      <div class="card-pills"><span class="pill">Playwright</span><span class="pill">Cypress</span><span class="pill">Jest</span><span class="pill">Postman</span><span class="pill">Selenium</span></div>
+      <div class="card-detail">
+        <div class="detail-grid">
+          <div class="detail-box"><h4>Day-to-day</h4><p>Writes end-to-end, unit and integration tests, defines test plans for new features, embeds tests into CI/CD pipelines, promotes a quality-first culture within the team.</p></div>
+          <div class="detail-box full"><h4>Barcelona context</h4><p>Often undervalued in Spain but critically important at BCN's B2B SaaS companies — a single production bug can break an enterprise client's trust immediately. <strong>Playwright is increasingly preferred over Cypress</strong> in BCN's startup ecosystem. Good QA engineers with real automation skills are harder to find than most expect and well worth competing for.</p></div>
+        </div>
+        <div class="flags-grid">
+          <div class="flag-box flag-green"><h4>Green flags</h4><ul><li>Builds real automation, not just manual test scripts</li><li>Understands the testing pyramid — knows when to use each layer</li><li>Has embedded tests into CI/CD pipelines</li><li>Thinks about quality from the start, not at the end</li></ul></div>
+          <div class="flag-box flag-red"><h4>Red flags</h4><ul><li>Only manual testing experience — no automation skills</li><li>Has never integrated tests into a CI/CD pipeline</li><li>Sees quality as someone else's job</li></ul></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══ LEVELS & SALARIES ═══ -->
+<div class="section" id="levels">
+  <div class="sec-header">
+    <div class="sec-title">Seniority levels & salaries</div>
+    <div class="sec-desc">Seniority levels explained, salary data from Qamyno's 2025 Barcelona Salary Guide — the most precise BCN-focused dataset available.</div>
+  </div>
+
+  <div class="salary-download">
+    <div class="sd-icon">📊</div>
+    <div class="sd-body">
+      <h4>2025 Barcelona Salary Guide — by Qamyno</h4>
+      <p>Salary data for 60+ IT, Sales, Marketing and Product roles in Barcelona. Sourced from real offers and candidate expectations in BCN's market.</p>
+    </div>
+    <a href="Barcelona_Salary_Guide_2025_Qamyno.pdf" download class="sd-btn">⬇ Download PDF</a>
+  </div>
+
+  <div class="warn-banner">
+    <strong>Title inflation is real in BCN.</strong> Many candidates carry "Senior" titles from companies where the bar was low. Always dig into actual scope and impact. Ask: "How many engineers did you mentor?" and "What's the largest system you designed end to end?"
+  </div>
+
+  <div class="levels-table">
+    <div class="lvl-header"><div>Level</div><div>What they do</div><div>What to look for in BCN</div><div>BCN salary</div></div>
+    <div class="lvl-row">
+      <div><span class="lvl-badge"><span class="lvl-dot" style="background:#10b981"></span>Junior</span></div>
+      <div><h4>Works with supervision</h4><p>Well-defined tasks, learns fast, asks the right questions, contributes code reviewed by seniors.</p></div>
+      <div><p style="font-size:12px;color:var(--text2)">0–2 yrs. Strong fundamentals, curiosity, coachability. UPC/UB CS degree or bootcamp + real projects both fine. English expected.</p></div>
+      <div class="lvl-sal">€25–46k<span>gross / year</span></div>
+    </div>
+    <div class="lvl-row">
+      <div><span class="lvl-badge"><span class="lvl-dot" style="background:#3b82f6"></span>Mid-level</span></div>
+      <div><h4>Works independently</h4><p>Owns medium features end to end. Does code reviews. Little day-to-day guidance needed on familiar tasks.</p></div>
+      <div><p style="font-size:12px;color:var(--text2)">2–5 yrs. Has shipped features in a real product with real users. Communicates trade-offs. English working proficiency required at most BCN companies.</p></div>
+      <div class="lvl-sal">€35–65k<span>gross / year</span></div>
+    </div>
+    <div class="lvl-row">
+      <div><span class="lvl-badge"><span class="lvl-dot" style="background:#f59e0b"></span>Senior</span></div>
+      <div><h4>Multiplies the team</h4><p>Leads technical decisions. Mentors juniors. Designs systems. Unblocks others. Most sought-after profile in BCN.</p></div>
+      <div><p style="font-size:12px;color:var(--text2)">5+ yrs. Force multiplier. Has designed at least one system at scale. Glovo / Typeform / Factorial experience is a strong signal. English fluency required.</p></div>
+      <div class="lvl-sal">€55–90k<span>gross / year</span></div>
+    </div>
+    <div class="lvl-row">
+      <div><span class="lvl-badge"><span class="lvl-dot" style="background:#8b5cf6"></span>Staff / Lead</span></div>
+      <div><h4>Cross-team technical impact</h4><p>Solves problems affecting multiple teams. Sets architectural standards. Pure IC — no direct reports required.</p></div>
+      <div><p style="font-size:12px;color:var(--text2)">8+ yrs. Rare in BCN — many at this level work remotely for international companies. Expect to compete with London / Amsterdam salaries.</p></div>
+      <div class="lvl-sal">€88–115k<span>gross / year</span></div>
+    </div>
+    <div class="lvl-row">
+      <div><span class="lvl-badge"><span class="lvl-dot" style="background:#ef4444"></span>Principal / CTO</span></div>
+      <div><h4>Company-wide technical direction</h4><p>Defines the engineering org's long-term strategy. In startups, often the founding CTO or first technical hire.</p></div>
+      <div><p style="font-size:12px;color:var(--text2)">10+ yrs. Has built or significantly scaled a real system. CTO salary per Qamyno: €80–150k.</p></div>
+      <div class="lvl-sal">€100–150k<span>gross / year</span></div>
+    </div>
+  </div>
+
+  <div class="subsec">Salary benchmarks by role — BCN 2025</div>
+  <div class="banner" style="margin-bottom:16px"><strong>Source:</strong> Qamyno's 2025 Barcelona Salary Guide. Data from real salary offers by BCN-based companies and candidate expectations across startups, scale-ups and corporations. All figures gross annual base salary in euros.</div>
+
+  <div class="subsec-sm">Development</div>
+  <div class="sal-table-wrap">
+    <table class="sal-table">
+      <thead><tr><th>Role</th><th>1–3 years</th><th>4–7 years</th><th>8+ years</th></tr></thead>
+      <tbody>
+        <tr><td class="role-name">Python Developer</td><td class="sal-val">€30–40k</td><td class="sal-val">€40–55k</td><td class="sal-val">€55–80k</td></tr>
+        <tr><td class="role-name">Node.JS Developer</td><td class="sal-val">€30–45k</td><td class="sal-val">€45–65k</td><td class="sal-val">€65–85k</td></tr>
+        <tr><td class="role-name">Golang Developer</td><td class="sal-val">€30–45k</td><td class="sal-val">€45–65k</td><td class="sal-val">€65–71k</td></tr>
+        <tr><td class="role-name">Java Developer</td><td class="sal-val">€30–40k</td><td class="sal-val">€40–55k</td><td class="sal-val">€55–95k</td></tr>
+        <tr><td class="role-name">PHP Developer</td><td class="sal-val">€30–40k</td><td class="sal-val">€40–55k</td><td class="sal-val">€55–80k</td></tr>
+        <tr><td class="role-name">Scala Developer</td><td class="sal-val">€30–45k</td><td class="sal-val">€45–65k</td><td class="sal-val">€65–95k</td></tr>
+        <tr><td class="role-name">Ruby on Rails Developer</td><td class="sal-val">€30–40k</td><td class="sal-val">€40–60k</td><td class="sal-val">€60–80k</td></tr>
+        <tr><td class="role-name">React Developer (Frontend)</td><td class="sal-val">€35–55k</td><td class="sal-val">€50–70k</td><td class="sal-val">€70–85k</td></tr>
+        <tr><td class="role-name">Vue Developer</td><td class="sal-val">€30–45k</td><td class="sal-val">€45–60k</td><td class="sal-val">€60–75k</td></tr>
+        <tr><td class="role-name">Angular Developer</td><td class="sal-val">€35–45k</td><td class="sal-val">€45–60k</td><td class="sal-val">€60–85k</td></tr>
+        <tr><td class="role-name">JS Developer (general)</td><td class="sal-val">€35–46k</td><td class="sal-val">€46–58k</td><td class="sal-val">€58–75k</td></tr>
+        <tr><td class="role-name">Full Stack (PHP/React)</td><td class="sal-val">€30–40k</td><td class="sal-val">€40–50k</td><td class="sal-val">€50–70k</td></tr>
+        <tr><td class="role-name">Full Stack (Node/React)</td><td class="sal-val">€30–40k</td><td class="sal-val">€35–50k</td><td class="sal-val">€50–70k</td></tr>
+        <tr><td class="role-name">UI/UX Designer</td><td class="sal-val">€30–40k</td><td class="sal-val">€40–70k</td><td class="sal-val">€70–85k</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="subsec-sm">Data & AI</div>
+  <div class="sal-table-wrap">
+    <table class="sal-table">
+      <thead><tr><th>Role</th><th>1–3 years</th><th>4–7 years</th><th>8+ years</th></tr></thead>
+      <tbody>
+        <tr><td class="role-name">Data Analyst</td><td class="sal-val">€33–40k</td><td class="sal-val">€40–60k</td><td class="sal-val">€60–85k</td></tr>
+        <tr><td class="role-name">Data Engineer</td><td class="sal-val">€35–50k</td><td class="sal-val">€50–65k</td><td class="sal-val">€65–100k</td></tr>
+        <tr><td class="role-name">Data Scientist</td><td class="sal-val">€38–50k</td><td class="sal-val">€50–60k</td><td class="sal-val">€60–77k</td></tr>
+        <tr><td class="role-name">Machine Learning Engineer</td><td class="sal-val">€35–45k</td><td class="sal-val">€45–60k</td><td class="sal-val">€60–95k</td></tr>
+        <tr><td class="role-name">ML Specialist</td><td class="sal-sal-na sal-na">N/A</td><td class="sal-val">€50–60k</td><td class="sal-val">€60–90k</td></tr>
+        <tr><td class="role-name">AI Researcher</td><td class="sal-val">€45–55k</td><td class="sal-val">€55–70k</td><td class="sal-na">N/A</td></tr>
+        <tr><td class="role-name">BI Developer</td><td class="sal-val">€30–35k</td><td class="sal-val">€35–55k</td><td class="sal-val">€55–80k</td></tr>
+        <tr><td class="role-name">BI Analyst</td><td class="sal-val">€32–33k</td><td class="sal-val">€33–50k</td><td class="sal-val">€50–70k</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="subsec-sm">Infrastructure, Testing & Product</div>
+  <div class="sal-table-wrap">
+    <table class="sal-table">
+      <thead><tr><th>Role</th><th>1–3 years</th><th>4–7 years</th><th>8+ years</th></tr></thead>
+      <tbody>
+        <tr><td class="role-name">AWS DevOps Engineer</td><td class="sal-val">€35–45k</td><td class="sal-val">€45–60k</td><td class="sal-val">€70–90k</td></tr>
+        <tr><td class="role-name">GCP DevOps Engineer</td><td class="sal-val">€33–43k</td><td class="sal-val">€45–55k</td><td class="sal-val">€65–85k</td></tr>
+        <tr><td class="role-name">Azure DevOps Engineer</td><td class="sal-val">€32–42k</td><td class="sal-val">€45–55k</td><td class="sal-val">€65–80k</td></tr>
+        <tr><td class="role-name">QA Manual</td><td class="sal-val">€25–35k</td><td class="sal-val">€35–45k</td><td class="sal-val">€45–60k</td></tr>
+        <tr><td class="role-name">QA Automation</td><td class="sal-val">€35–40k</td><td class="sal-val">€40–70k</td><td class="sal-val">€70–85k</td></tr>
+        <tr><td class="role-name">QA Manager</td><td class="sal-na">N/A</td><td class="sal-val">€60–70k</td><td class="sal-val">€70–82k</td></tr>
+        <tr><td class="role-name">Product Manager</td><td class="sal-val">€30–40k</td><td class="sal-val">€40–47k</td><td class="sal-val">€47–55k</td></tr>
+        <tr><td class="role-name">Product Designer</td><td class="sal-val">€30–38k</td><td class="sal-val">€38–50k</td><td class="sal-val">€50–70k</td></tr>
+        <tr><td class="role-name">Head of Product</td><td class="sal-na">N/A</td><td class="sal-val">€63–72k</td><td class="sal-val">€72–120k</td></tr>
+        <tr><td class="role-name">CTO</td><td class="sal-na">N/A</td><td class="sal-na">N/A</td><td class="sal-val">€80–150k</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="tracks" style="margin-top:32px">
+    <div class="track-box t-ic">
+      <h3>IC track — Individual Contributor</h3>
+      <div class="track-path"><span class="track-node">Junior</span><span class="track-arrow">→</span><span class="track-node">Mid</span><span class="track-arrow">→</span><span class="track-node">Senior</span><span class="track-arrow">→</span><span class="track-node">Staff</span><span class="track-arrow">→</span><span class="track-node">Principal</span></div>
+      <p>Great engineers don't have to become managers. BCN's mature companies (Glovo, Typeform, King) now have proper IC ladders where a Staff Engineer earns as much as an EM. If a Senior says they don't want to manage people — it's a career choice, not a ceiling.</p>
+    </div>
+    <div class="track-box t-mgr">
+      <h3>Management track</h3>
+      <div class="track-path"><span class="track-node">Senior</span><span class="track-arrow">→</span><span class="track-node">EM</span><span class="track-arrow">→</span><span class="track-node">Director</span><span class="track-arrow">→</span><span class="track-node">VP Eng</span><span class="track-arrow">→</span><span class="track-node">CTO</span></div>
+      <p>The IC-to-Manager transition is the hardest career shift in tech. Always ask candidates early which track they want. Hiring someone on the wrong track wastes significant time and money for everyone involved.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ STACKS ═══ -->
+<div class="section" id="stacks">
+  <div class="sec-header">
+    <div class="sec-title">Tech stacks in BCN</div>
+    <div class="sec-desc">You don't need to code — knowing which tools go together and what signals a modern team makes you a much more credible conversation partner for engineers and hiring managers.</div>
+  </div>
+  <div class="stack-tabs">
+    <button class="stack-tab active" onclick="showStack('frontend',this)">Frontend</button>
+    <button class="stack-tab" onclick="showStack('backend',this)">Backend</button>
+    <button class="stack-tab" onclick="showStack('infra',this)">Cloud & Infra</button>
+  </div>
+
+  <div class="stack-panel active" id="stack-frontend">
+    <div class="stack-category">
+      <div class="stack-cat-title">Frameworks & UI libraries</div>
+      <div class="stack-grid">
+        <div class="stack-card"><h4>React</h4><p>The dominant UI framework at BCN product companies. Typeform, Factorial, Glovo, Wallapop all use it. The standard, not a differentiator — look for TypeScript alongside it.</p><span class="sig-badge sig-high">BCN standard</span></div>
+        <div class="stack-card"><h4>TypeScript</h4><p>JavaScript with type safety. Reduces bugs dramatically. Most modern BCN frontends use it. A senior frontend candidate not using TypeScript is a yellow flag worth probing.</p><span class="sig-badge sig-high">Expected at senior</span></div>
+        <div class="stack-card"><h4>Next.js</h4><p>Built on React, adds server-side rendering and static generation. Popular at BCN ecommerce and marketplace companies where SEO and load speed directly affect revenue.</p><span class="sig-badge sig-high">Common in BCN</span></div>
+        <div class="stack-card"><h4>Vue.js</h4><p>Popular at agencies, mid-size BCN companies and many established products. More common in BCN than people assume — don't dismiss Vue developers, especially for Full Stack or agency-grown products.</p><span class="sig-badge sig-med">Agencies / mid-market</span></div>
+        <div class="stack-card"><h4>Angular</h4><p>Google's enterprise framework. Common at CaixaBank Tech, Sabadell digital teams and corporate environments. Rarely seen at BCN product startups but significant in the wider BCN tech market.</p><span class="sig-badge sig-med">Enterprise / banking</span></div>
+        <div class="stack-card"><h4>Svelte / SvelteKit</h4><p>A newer, lighter alternative gaining real traction. Seeing it on a CV signals someone who actively follows the frontend ecosystem and isn't afraid to learn emerging tools.</p><span class="sig-badge sig-grow">Emerging signal</span></div>
+        <div class="stack-card"><h4>Nuxt.js</h4><p>Vue's equivalent of Next.js — adds SSR and SSG to Vue applications. Common at companies running Vue on the frontend who want better performance and SEO. Worth knowing if you recruit for Vue roles.</p><span class="sig-badge sig-med">Vue ecosystem</span></div>
+        <div class="stack-card"><h4>React Native</h4><p>Cross-platform mobile using React. Common at startups wanting to share JS across web and mobile. Being displaced by Flutter in BCN but still widely used, especially at companies already on React.</p><span class="sig-badge sig-med">Mobile / startups</span></div>
+      </div>
+    </div>
+    <div class="stack-category">
+      <div class="stack-cat-title">Styling, tooling & testing</div>
+      <div class="stack-grid">
+        <div class="stack-card"><h4>Tailwind CSS</h4><p>Utility-first CSS framework. Very common at BCN startups. Signals a modern frontend setup with faster UI iteration cycles. If you see it, the team cares about developer experience.</p><span class="sig-badge sig-high">Common in BCN</span></div>
+        <div class="stack-card"><h4>CSS Modules / Styled Components</h4><p>Component-scoped CSS solutions. Common at companies with larger frontend teams who need to avoid style conflicts. Less trendy than Tailwind now but widely used in established codebases.</p><span class="sig-badge sig-med">Established pattern</span></div>
+        <div class="stack-card"><h4>Storybook</h4><p>Component library documentation. Seeing this signals someone who thinks about reusability and design-engineering collaboration — a strong positive signal at any seniority level.</p><span class="sig-badge sig-med">Quality signal</span></div>
+        <div class="stack-card"><h4>Playwright</h4><p>End-to-end testing tool. Rapidly overtaking Cypress as the BCN standard. Seeing it means someone cares about quality, not just shipping. Microsoft-backed with active development.</p><span class="sig-badge sig-grow">BCN preference now</span></div>
+        <div class="stack-card"><h4>Cypress</h4><p>The previous end-to-end testing standard. Still widely used and perfectly valid. Playwright is replacing it for new projects but a Cypress-experienced candidate absolutely knows what they're doing.</p><span class="sig-badge sig-med">Still common</span></div>
+        <div class="stack-card"><h4>Vite</h4><p>Modern build tool, has largely replaced Webpack in new projects. Dramatically faster than Webpack. Seeing it signals someone building new projects with current tooling standards.</p><span class="sig-badge sig-high">Replacing Webpack</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stack-panel" id="stack-backend">
+    <div class="stack-category">
+      <div class="stack-cat-title">Languages & frameworks</div>
+      <div class="stack-grid">
+        <div class="stack-card"><h4>Python + FastAPI</h4><p>The most common modern backend stack at BCN product startups. FastAPI for high-performance APIs with automatic docs. Signals a tech-forward team that values developer ergonomics.</p><span class="sig-badge sig-high">BCN standard</span></div>
+        <div class="stack-card"><h4>Python + Django</h4><p>More full-featured — includes admin panel, ORM, auth out of the box. Popular at platforms with ops-heavy backends. Many BCN companies use Django for the product and FastAPI for new microservices.</p><span class="sig-badge sig-high">Very common</span></div>
+        <div class="stack-card"><h4>Go (Golang)</h4><p>Glovo's architecture made Go more common in BCN than anywhere else in Spain. Seeing it signals performance-conscious, experienced engineering. Positive signal at any seniority level — scarce and valuable.</p><span class="sig-badge sig-high">BCN differentiator</span></div>
+        <div class="stack-card"><h4>Node.js + NestJS</h4><p>JavaScript on the server with a structured, opinionated framework. Popular at teams wanting to share TypeScript across frontend and backend. NestJS adds the structure needed to scale well beyond early-stage.</p><span class="sig-badge sig-med">Common at startups</span></div>
+        <div class="stack-card"><h4>Node.js + Express</h4><p>The minimal Node.js setup. Very common in earlier-stage products. If seen at a company with 50+ engineers and no migration plan to something more structured, it may signal accumulated technical debt.</p><span class="sig-badge sig-med">Early-stage / legacy</span></div>
+        <div class="stack-card"><h4>PHP + Laravel</h4><p>Far more common in BCN than most recruiters realise. Laravel is a modern, elegant PHP framework used by thousands of companies globally. Many BCN ecommerce, media and SaaS companies run on it. Don't dismiss PHP developers — Laravel is genuinely good engineering.</p><span class="sig-badge sig-high">Very common in BCN</span></div>
+        <div class="stack-card"><h4>PHP + Symfony</h4><p>PHP's enterprise-grade framework. More structured and verbose than Laravel. Common at larger companies, government projects and any BCN company building with Drupal. Signals a disciplined, architecturally-minded backend engineer.</p><span class="sig-badge sig-med">Enterprise / agency</span></div>
+        <div class="stack-card"><h4>Java + Spring Boot</h4><p>Less common at BCN product startups than in Madrid, but still dominant at CaixaBank Tech, Sabadell digital teams and larger corporate tech departments. Robust, well-tested and enterprise-grade.</p><span class="sig-badge sig-med">Enterprise / banking</span></div>
+        <div class="stack-card"><h4>Ruby on Rails</h4><p>Less trendy now but many successful BCN products were built on Rails and are still running. Companies with Rails codebases need candidates who maintain and modernise them — don't write off this experience.</p><span class="sig-badge sig-legacy">Maintained legacy</span></div>
+        <div class="stack-card"><h4>GraphQL</h4><p>An alternative to REST APIs. Common at product companies with complex, nested data requirements. Typeform and several BCN SaaS companies use it extensively. Signals API design maturity.</p><span class="sig-badge sig-med">Product signal</span></div>
+        <div class="stack-card"><h4>.NET / C#</h4><p>Microsoft's enterprise stack. Common at BCN companies with Microsoft infrastructure, gaming studios (Unity uses C#) and some fintech. Less common at startups but a legitimate and large talent pool.</p><span class="sig-badge sig-med">Enterprise / gaming</span></div>
+        <div class="stack-card"><h4>Scala + Kafka</h4><p>Appears in data-heavy engineering at Typeform and Wallapop. Niche but signals a sophisticated data platform when seen together. Harder to recruit for — expect to search longer and pay a premium.</p><span class="sig-badge sig-grow">Niche / senior</span></div>
+      </div>
+    </div>
+    <div class="stack-category">
+      <div class="stack-cat-title">Databases</div>
+      <div class="stack-grid">
+        <div class="stack-card"><h4>PostgreSQL</h4><p>The most popular relational DB at BCN startups. Robust, open source and extremely powerful. If a backend engineer hasn't used it, ask why — it's the de facto standard.</p><span class="sig-badge sig-high">BCN standard</span></div>
+        <div class="stack-card"><h4>MySQL / MariaDB</h4><p>Very common at companies with legacy stacks and PHP backends (Laravel uses it by default). Still widely used — don't dismiss it. Newer BCN product companies default to PostgreSQL but MySQL remains huge.</p><span class="sig-badge sig-high">Very common</span></div>
+        <div class="stack-card"><h4>MongoDB</h4><p>NoSQL document database. Useful when data doesn't have a fixed structure. Common at startups with flexible or rapidly evolving data models. Often used alongside a relational DB.</p><span class="sig-badge sig-med">Flexible data</span></div>
+        <div class="stack-card"><h4>Redis</h4><p>In-memory cache and key-value store. Almost universal at BCN scale-ups — used for sessions, caching and real-time features. Seeing it signals a team that cares about performance.</p><span class="sig-badge sig-high">Near-universal</span></div>
+        <div class="stack-card"><h4>Elasticsearch</h4><p>Search and analytics engine. Very common at marketplaces (Idealista, Wallapop) and ecommerce. If search is a core product feature, Elasticsearch experience is a strong signal.</p><span class="sig-badge sig-med">Marketplace signal</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stack-panel" id="stack-infra">
+    <div class="stack-category">
+      <div class="stack-cat-title">Cloud providers</div>
+      <div class="stack-grid">
+        <div class="stack-card"><h4>AWS</h4><p>The most used cloud in BCN. eu-west-1 (Ireland) is the default region. AWS certifications are actively valued — not just a nice-to-have. The safest bet for any infrastructure hire.</p><span class="sig-badge sig-high">BCN standard</span></div>
+        <div class="stack-card"><h4>GCP</h4><p>More prevalent in BCN than anywhere else in Spain. Glovo's architecture choices made GCP and BigQuery a local standard for data-intensive companies. Strong signal for data-heavy roles.</p><span class="sig-badge sig-high">BCN differentiator</span></div>
+        <div class="stack-card"><h4>Azure</h4><p>Present at companies with Microsoft ecosystems. Less common at BCN product startups. Spanish public sector and large corporates use it heavily. SAP and Dynamics shops almost always on Azure.</p><span class="sig-badge sig-med">Enterprise / public sector</span></div>
+      </div>
+    </div>
+    <div class="stack-category">
+      <div class="stack-cat-title">Containerisation, orchestration & monitoring</div>
+      <div class="stack-grid">
+        <div class="stack-card"><h4>Docker</h4><p>Packages an app with everything it needs to run consistently. Near-universal in BCN. A developer who hasn't used Docker is a concern for any production engineering role at any level.</p><span class="sig-badge sig-high">Non-negotiable</span></div>
+        <div class="stack-card"><h4>Kubernetes (K8s)</h4><p>Manages many Docker containers at scale. Appears at more mature teams. Real production K8s experience is a strong positive signal — means the candidate has worked at genuine scale.</p><span class="sig-badge sig-high">Maturity signal</span></div>
+        <div class="stack-card"><h4>Terraform</h4><p>Infrastructure as code. Standard for senior DevOps/Platform roles in BCN. Absence at senior level is a yellow flag. If they only click through cloud consoles, they're not a senior DevOps engineer.</p><span class="sig-badge sig-high">Senior requirement</span></div>
+        <div class="stack-card"><h4>GitHub Actions</h4><p>CI/CD automation. Has largely replaced Jenkins in the BCN startup ecosystem. Signals a modern, developer-friendly workflow. If a team still uses Jenkins, ask about their migration plans.</p><span class="sig-badge sig-high">Modern standard</span></div>
+        <div class="stack-card"><h4>Datadog</h4><p>Monitoring, logging and APM. A company using Datadog takes reliability seriously. Common at Glovo, Typeform, Flywire and the BCN scale-up layer. Seeing it signals a mature ops culture.</p><span class="sig-badge sig-med">Reliability signal</span></div>
+        <div class="stack-card"><h4>Grafana + Prometheus</h4><p>Open source monitoring stack. Common at BCN companies who want full control over their observability. Often used alongside Datadog or as a lower-cost alternative at earlier-stage companies.</p><span class="sig-badge sig-med">Ops awareness</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ AI SECTION ═══ -->
+<div class="section" id="ai">
+  <div class="sec-header">
+    <div class="sec-title">AI & Machine Learning</div>
+    <div class="sec-desc">AI roles are now among the most in-demand and hardest to fill in BCN. This section gives you everything you need to screen candidates, understand client requirements, and speak the language.</div>
+  </div>
+
+  <div class="subsec">Core AI concepts — the Russian nesting doll</div>
+  <div class="ai-concept-grid">
+    <div class="ai-concept-card">
+      <div class="ai-tag">Outermost layer</div>
+      <h4>Artificial Intelligence (AI)</h4>
+      <p>The broad concept of machines behaving "smart." Everything from a spam filter to GPT-4 is technically AI. When a JD says "AI experience," always ask what they actually mean — it can mean almost anything.</p>
+    </div>
+    <div class="ai-concept-card">
+      <div class="ai-tag">Subset of AI</div>
+      <h4>Machine Learning (ML)</h4>
+      <p>Systems that learn from data patterns instead of being explicitly programmed. "Tell me when an email is spam" rather than "match emails containing these words." The foundation of most AI products.</p>
+    </div>
+    <div class="ai-concept-card">
+      <div class="ai-tag">Subset of ML</div>
+      <h4>Deep Learning (DL)</h4>
+      <p>Complex ML inspired by how the human brain works — using neural networks with many layers. Powers image recognition, voice assistants and large language models.</p>
+    </div>
+    <div class="ai-concept-card">
+      <div class="ai-tag">Subset of DL</div>
+      <h4>Generative AI (GenAI)</h4>
+      <p>AI that <em>creates</em> new content — text, images, code, audio — rather than just analysing existing content. ChatGPT, Claude, Midjourney, GitHub Copilot. The highest-demand area in 2025-2026.</p>
+    </div>
+    <div class="ai-concept-card">
+      <div class="ai-tag">Key term</div>
+      <h4>LLM (Large Language Model)</h4>
+      <p>The "brain" of modern AI — GPT-4, Claude, Gemini. Trained on massive amounts of text data. Understands and generates human language. When a JD says "LLM experience," they mean building products on top of these models.</p>
+    </div>
+    <div class="ai-concept-card">
+      <div class="ai-tag">Key term</div>
+      <h4>RAG (Retrieval-Augmented Generation)</h4>
+      <p>Giving an AI access to specific, up-to-date or private data so it doesn't "hallucinate" outdated information. Example: connecting an LLM to your company's internal documentation so it can answer questions accurately.</p>
+    </div>
+    <div class="ai-concept-card">
+      <div class="ai-tag">Key term</div>
+      <h4>Fine-tuning</h4>
+      <p>Taking a pre-built model and giving it extra training on a specific niche — medical data, legal documents, your company's tone of voice. Makes a general model much better at one specific task.</p>
+    </div>
+    <div class="ai-concept-card">
+      <div class="ai-tag">Key term</div>
+      <h4>AI Agents</h4>
+      <p>AI that doesn't just chat — it completes tasks. An agent has a goal, uses "tools" (browser, CRM, code executor) to achieve it, and decides its own next steps. The highest-demand area in 2025: "agentic AI."</p>
+    </div>
+  </div>
+
+  <div class="subsec">Voice & Audio AI — what clients mean when they ask for it</div>
+  <div class="banner">When a client asks for a <strong>"Voice AI engineer,"</strong> they want someone who can stitch three things together in real time: convert speech to text, process it with an LLM, and convert the response back to natural-sounding speech — all with minimal delay (latency). If there's a perceptible pause, the experience breaks.</div>
+  <div class="stack-grid" style="margin-bottom:28px">
+    <div class="stack-card"><h4>STT — Speech to Text</h4><p>The AI listens to audio and converts it to text. Key tools: OpenAI Whisper, Deepgram, AssemblyAI. If a candidate knows STT pipelines, they understand the first step of any voice AI product.</p><span class="sig-badge sig-high">Voice pipeline step 1</span></div>
+    <div class="stack-card"><h4>LLM — The Brain</h4><p>The text from STT is sent to a language model (GPT-4, Claude, Gemini) which understands the input and generates a response. The LLM is the middle layer — the "thinking" step. Key challenge: making this fast enough that the conversation doesn't feel robotic.</p><span class="sig-badge sig-high">Voice pipeline step 2</span></div>
+    <div class="stack-card"><h4>TTS — Text to Speech</h4><p>Takes text (the LLM's response) and converts it into natural-sounding human voice. Key tools: ElevenLabs, Cartesia, Azure TTS. The quality here determines how "human" the voice AI sounds.</p><span class="sig-badge sig-high">Voice pipeline step 3</span></div>
+    <div class="stack-card"><h4>LiveKit</h4><p>Critical infrastructure for real-time audio/video. If a candidate knows LiveKit, they know how to build voice apps without awkward delays. A very specific signal that someone has actually built voice AI, not just read about it.</p><span class="sig-badge sig-grow">Strong signal</span></div>
+    <div class="stack-card"><h4>Latency</h4><p>The #1 enemy in voice AI — the delay between a human speaking and the AI responding. Everything in a voice AI pipeline is optimised to reduce this. If a candidate doesn't mention latency, they haven't worked on voice AI in production.</p><span class="sig-badge sig-grow">Prod experience signal</span></div>
+  </div>
+
+  <div class="subsec">AI agents — the highest-demand area right now</div>
+  <div class="stack-grid" style="margin-bottom:28px">
+    <div class="stack-card"><h4>LangChain</h4><p>The most popular framework for building LLM-powered applications and agents. If a candidate knows LangChain, they can connect LLMs to databases, APIs, and other tools. Very common on AI engineer CVs.</p><span class="sig-badge sig-high">Agent standard</span></div>
+    <div class="stack-card"><h4>LangGraph</h4><p>LangChain's framework for building multi-agent systems with complex state management. More advanced than LangChain alone. Seeing it signals someone working on sophisticated agentic workflows.</p><span class="sig-badge sig-grow">Advanced signal</span></div>
+    <div class="stack-card"><h4>CrewAI</h4><p>Framework for orchestrating multiple AI agents that work together. One agent researches, another writes, a third reviews — like a team. Growing rapidly in popularity.</p><span class="sig-badge sig-grow">Multi-agent</span></div>
+    <div class="stack-card"><h4>Vector Databases</h4><p>Pinecone, Weaviate, Milvus — databases that store AI embeddings for semantic search. Seeing these on a CV is one of the strongest signals that someone has built real RAG systems, not just demos.</p><span class="sig-badge sig-high">RAG signal</span></div>
+    <div class="stack-card"><h4>MLflow / W&B</h4><p>Tools for tracking ML experiments, managing models and monitoring performance in production. Seeing these signals someone who deploys models and then monitors them — not just trains them in notebooks.</p><span class="sig-badge sig-high">Production signal</span></div>
+    <div class="stack-card"><h4>Hugging Face</h4><p>The GitHub of AI — a platform for sharing and using pre-trained models. Contributions to Hugging Face (models, datasets, spaces) are one of the strongest AI portfolio signals you can find.</p><span class="sig-badge sig-high">Portfolio signal</span></div>
+  </div>
+
+  <div class="subsec">AI/ML roles in the market</div>
+  <div class="ai-roles-table">
+    <div class="ai-roles-row header"><div>Role</div><div>The "vibe"</div><div>Key skills to look for</div></div>
+    <div class="ai-roles-row">
+      <div><h4>ML / AI Engineer</h4></div>
+      <div><span class="vibe">The Architect</span></div>
+      <div><p>Python, PyTorch, TensorFlow, MLflow, W&B, cloud deployment (AWS/GCP). Takes models from research to production. The most in-demand profile in BCN right now. <strong>Salary: €45–95k+</strong> depending on seniority.</p></div>
+    </div>
+    <div class="ai-roles-row">
+      <div><h4>Agentic Workflow Engineer</h4></div>
+      <div><span class="vibe">The Logic Designer</span></div>
+      <div><p>LangChain, LangGraph, CrewAI, AutoGen, Vector Databases (Pinecone, Weaviate). Designs the "brain" of AI agent systems. Builds the flows that let AI models take real actions in the world. Very new, very scarce.</p></div>
+    </div>
+    <div class="ai-roles-row">
+      <div><h4>Voice / Conversational Engineer</h4></div>
+      <div><span class="vibe">The Audio Specialist</span></div>
+      <div><p>LiveKit, Vapi, Retell AI, STT/TTS pipelines, latency optimisation. Builds voice interfaces that feel natural in real time. The rarest AI specialisation currently in BCN — if you find one, move fast.</p></div>
+    </div>
+    <div class="ai-roles-row">
+      <div><h4>NLP Specialist</h4></div>
+      <div><span class="vibe">The Language Expert</span></div>
+      <div><p>Tokenisation, Transformers architecture, semantic search, embeddings. Deep understanding of how language models work under the hood. More research-oriented than the other AI roles.</p></div>
+    </div>
+    <div class="ai-roles-row">
+      <div><h4>AI Product Manager</h4></div>
+      <div><span class="vibe">The Strategist</span></div>
+      <div><p>Understanding what AI can and cannot do, translating business problems into AI use cases, managing uncertainty in AI product development. A very specific skill set — most PMs don't have it yet.</p></div>
+    </div>
+    <div class="ai-roles-row">
+      <div><h4>Data Scientist (ML-focused)</h4></div>
+      <div><span class="vibe">The Experimenter</span></div>
+      <div><p>PyTorch, scikit-learn, statistical modelling, A/B testing, feature engineering. Designs and validates the models that ML engineers then deploy. Distinction: Data Scientists experiment, ML Engineers ship.</p></div>
+    </div>
+  </div>
+
+  <div class="ai-trap">
+    <strong>⚠ The "Prompt Wrapper" Trap:</strong> Beware of candidates who say they "build AI" but only know how to write prompts in ChatGPT. A true AI engineer understands the infrastructure, APIs, data flow and deployment pipeline. Ask: "What was the most technically challenging part of your last AI project?" — prompt engineers will struggle to answer this with real technical depth.
+  </div>
+
+  <div class="ai-flags">
+    <div class="ai-flag-col g">
+      <h3>Green flags on an AI CV</h3>
+      <ul>
+        <li>Mentions of Vector Databases (Pinecone, Weaviate, Milvus) — signals real RAG experience</li>
+        <li>Experience with deployment — getting a model out of a notebook and into a real app</li>
+        <li>Knowledge of evals — how they test whether the AI is actually doing a good job</li>
+        <li>Contributions to open-source AI projects on GitHub or Hugging Face</li>
+        <li>Talks about latency, cost and inference optimisation — not just model accuracy</li>
+        <li>Has worked with MLflow, W&B or similar MLOps tooling</li>
+        <li>Mentions specific LLMs by name (not just "GPT") with context on why they chose them</li>
+        <li>Python is present and central — non-negotiable for any AI/ML role</li>
+      </ul>
+    </div>
+    <div class="ai-flag-col r">
+      <h3>Red flags on an AI CV</h3>
+      <ul>
+        <li>Uses every buzzword (LLM, RAG, Agent, GenAI) without explaining a specific use case</li>
+        <li>No mention of Python — the undisputed language of AI. If it's absent, probe deeply</li>
+        <li>Claims "10 years of experience in Generative AI" — the tech we use today is ~3 years old</li>
+        <li>All experience is demos, hackathons or tutorials — nothing deployed to real users</li>
+        <li>Only used OpenAI's API — no understanding of what's happening underneath the API call</li>
+        <li>Can't explain model evaluation beyond "I checked the accuracy"</li>
+        <li>No awareness of AI safety, hallucinations or responsible deployment practices</li>
+        <li>Lists "prompt engineering" as the primary AI skill — not a sufficient foundation</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="banner">
+    <strong>BCN AI context:</strong> The Barcelona Supercomputing Centre (BSC) and UPC's Computer Architecture department produce world-class ML talent locally. Many top AI engineers in BCN work remotely for US/UK companies and are hard to pull into full-time roles. <strong>If you find a strong AI/ML engineer in BCN, expect 2–3 other active processes — move in under a week.</strong> Salary benchmarks from Qamyno: ML Engineer €35–95k depending on seniority. For truly senior production LLM/agentic roles, the real market is well above €95k.
+  </div>
+</div>
+
+<!-- ═══ FLAGS ═══ -->
+<div class="section" id="flags">
+  <div class="sec-header">
+    <div class="sec-title">CV signals</div>
+    <div class="sec-desc">What to look for — and what to watch out for — when screening CVs in Barcelona's tech market.</div>
+  </div>
+  <div class="banner">
+    <strong>BCN recruiter tip:</strong> The best engineers often have sparse CVs but active GitHub profiles. A 2-page CV with 3 well-described projects beats a 5-page CV listing 40 technologies. Always Google the candidate before the screen — their blog, GitHub and LinkedIn together tell a more complete story than the CV alone.
+  </div>
+  <div class="flags-two-col">
+    <div class="flags-col g-col">
+      <h3>Green flags</h3>
+      <div class="flag-entry"><div class="flag-dot g-dot">✓</div><div><strong>BCN reference company experience</strong><p>Glovo, Typeform, Factorial, Wallapop, King, Criteo, Flywire — these companies trained engineers to a high bar. Alumni circulate frequently and are strong quality signals wherever they appear.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot g-dot">✓</div><div><strong>Active, maintained GitHub</strong><p>Not just forks — projects built and kept running over time. Commit history showing consistency over months is more valuable than a single flashy repo from 3 years ago.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot g-dot">✓</div><div><strong>Measurable impact on the CV</strong><p>"Reduced API latency by 60%", "grew checkout conversion by 12%" — numbers show someone who thinks about outcomes, not just activity and tasks.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot g-dot">✓</div><div><strong>Modern stack signals</strong><p>TypeScript, Go, dbt, Kubernetes, PyTorch, Playwright — signals someone current and self-directed in their learning. Absence at senior level is worth probing.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot g-dot">✓</div><div><strong>Logical seniority progression</strong><p>Junior → Mid → Senior with reasonable timeframes and clear growth in scope and responsibility. Title changes alone don't count — look for expanding ownership.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot g-dot">✓</div><div><strong>Public contributions beyond the CV</strong><p>Technical blog posts, conference talks (JSDay, PyCon ES, Big Things BCN), open source or Kaggle profiles. Signals a self-motivated learner who goes beyond the day job.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot g-dot">✓</div><div><strong>English fluency</strong><p>Working language at most BCN product companies. Verify in the first 5 minutes of the screen — discovering late wastes 3 weeks of everyone's time.</p></div></div>
+    </div>
+    <div class="flags-col r-col">
+      <h3>Red flags</h3>
+      <div class="flag-entry"><div class="flag-dot r-dot">✗</div><div><strong>Only consultancy work, never shipped a product</strong><p>Years of projects that were internal tools or never launched. Real product experience — where the work has live users who depend on it — is what matters.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot r-dot">✗</div><div><strong>30 technologies, no depth in any</strong><p>Depth in 2–3 things beats surface-level breadth. A CV with 30 technologies at "proficient" level signals someone who lists rather than demonstrates.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot r-dot">✗</div><div><strong>Duties listed, not outcomes</strong><p>"Responsible for backend development" tells you nothing. "Built the payment service processing 50k transactions/day" tells you everything.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot r-dot">✗</div><div><strong>No evidence of building anything</strong><p>No GitHub, no portfolio, no shipped product anywhere. For a senior+ hire this is a hard stop — no portfolio means no basis for objective evaluation.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot r-dot">✗</div><div><strong>Seniority title without matching scope</strong><p>A "Senior Engineer" who never mentored anyone, never designed a system, never owned a service end to end. The title was awarded, not earned.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot r-dot">✗</div><div><strong>Multiple short roles, unexplained</strong><p>One short stint happens. Three in a row is a pattern worth investigating directly in the screen.</p></div></div>
+      <div class="flag-entry"><div class="flag-dot r-dot">✗</div><div><strong>No English if the role requires it</strong><p>Discover this in the first 5 minutes of the screen, not after a full technical interview process has run its course.</p></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ SAAS ═══ -->
+<div class="section" id="saas">
+  <div class="sec-header">
+    <div class="sec-title">SaaS & business models</div>
+    <div class="sec-desc">Understanding how the company makes money makes you a sharper recruiter — you pitch more convincingly, understand urgency and know which roles actually matter to the business.</div>
+  </div>
+  <div class="banner">
+    <strong>What is SaaS?</strong> Software as a Service — the customer pays a monthly or annual subscription to access software over the internet. This creates <strong>predictable, recurring revenue</strong> that grows as the customer base grows. BCN examples: Factorial (HR), Typeform (forms), Holded (accounting), Signaturit (digital signatures).
+  </div>
+  <div class="subsec">The 3 numbers every recruiter should know</div>
+  <div class="kpi-row">
+    <div class="kpi-card"><div class="kpi-lbl">ARR</div><div class="kpi-val">Annual Recurring Revenue</div><div class="kpi-desc">The most important SaaS metric. "€2M ARR" = they invoice €2M/year on subscriptions. ARR milestones (€1M, €5M, €10M) are hiring inflection points — growth accelerates at each one.</div></div>
+    <div class="kpi-card"><div class="kpi-lbl">Churn rate</div><div class="kpi-val">% cancelling per month</div><div class="kpi-desc">5% monthly churn = 46% of customers gone in one year. Good B2B SaaS targets below 1% monthly. High churn = product problem = often urgent analytics or engineering hiring needed.</div></div>
+    <div class="kpi-card"><div class="kpi-lbl">Runway</div><div class="kpi-val">Months of cash left</div><div class="kpi-desc">If a company has €3M and burns €300k/month, they have 10 months runway. Short runway with no fundraise in sight = risk signal for candidates. Always factor this into how you pitch a role.</div></div>
+  </div>
+  <div class="subsec">Business model types in BCN's tech scene</div>
+  <div class="models-grid">
+    <div class="model-card"><h3>B2B SaaS</h3><span class="model-example">Factorial, Holded, Signaturit, Seqera</span><p>Sells software to companies. Higher deal sizes, longer sales cycles, annual contracts. BCN has a fast-growing B2B SaaS cluster in HR tech, legal tech and productivity. Engineers build for reliability and enterprise compliance.</p></div>
+    <div class="model-card"><h3>B2C / Consumer</h3><span class="model-example">Typeform, King, Fotocasa</span><p>Sells to individual consumers. Millions of users, lower price points, growth through virality. The engineering challenge is retention — users leave if frustrated even once. Speed and UX are everything.</p></div>
+    <div class="model-card"><h3>Marketplace</h3><span class="model-example">Glovo, Wallapop, Idealista BCN</span><p>Connects buyers and sellers, takes a cut. BCN has one of Europe's strongest marketplace engineering scenes. Challenges: real-time routing, demand forecasting, fraud detection, multi-sided trust.</p></div>
+    <div class="model-card"><h3>Freemium</h3><span class="model-example">Typeform free tier, Factorial free plan</span><p>Free product with limited features, paid for more. Goal: convert free users to paying (typical 2–5%). Product analytics is critical. Common entry strategy for B2B SaaS targeting Spanish SMEs.</p></div>
+    <div class="model-card"><h3>Usage-based / API-first</h3><span class="model-example">Vonage BCN R&D, BCN fintech APIs</span><p>Customer pays per API call or transaction. Growing as BCN develops more developer-tools and infrastructure startups. Revenue less predictable but grows naturally with usage.</p></div>
+    <div class="model-card"><h3>PLG / Enterprise</h3><span class="model-example">Typeform (PLG), Factorial enterprise tier</span><p>PLG = product itself drives acquisition — users sign up, get hooked, expand without a sales team. Enterprise = large-account sales, 6-figure contracts, 6–12 month cycles. BCN SaaS companies increasingly layer both.</p></div>
+  </div>
+  <div class="subsec">Startup funding stages — what they mean for recruiting</div>
+  <div class="funnel">
+    <div class="funnel-row"><div class="f-num">1</div><div class="f-body"><div class="f-label">Pre-seed / Seed</div><div class="f-desc">€0–2M raised · 3–10 people. Building the MVP. Hire generalists: Full Stack, PM/founder, Designer. Equity meaningful but highly risky. Common in BCN's 22@ incubator scene (Pier01, Convent, Barcelona Activa).</div></div><span class="f-badge" style="background:var(--green-bg);color:var(--green);border-color:var(--green-border)">High risk, high upside</span></div>
+    <div class="funnel-row"><div class="f-num">2</div><div class="f-body"><div class="f-label">Series A</div><div class="f-desc">€2–12M · 15–50 people. Proven product-market fit. Start specialising: separate Frontend, Backend, Data. First Engineering Manager. Most of BCN's active hiring market sits here.</div></div><span class="f-badge" style="background:var(--tag-eng-bg);color:var(--tag-eng-text);border-color:var(--tag-eng-border)">High growth</span></div>
+    <div class="funnel-row"><div class="f-num">3</div><div class="f-body"><div class="f-label">Series B / C</div><div class="f-desc">€12–60M · 50–250 people. Scaling aggressively. Hiring Staff Engineers, Data Scientists, DevOps, Security. Processes formalise. Factorial and Seqera sit in this zone.</div></div><span class="f-badge" style="background:var(--amber-bg);color:var(--amber);border-color:var(--amber-border)">Scale and process</span></div>
+    <div class="funnel-row"><div class="f-num">4</div><div class="f-body"><div class="f-label">Scale-up / Unicorn</div><div class="f-desc">€60M+ · 250+ people. Glovo, Typeform, Wallapop, Flywire. Specialised teams, defined salary bands, structured ladders. BCN tech's crown jewels for talent development.</div></div><span class="f-badge" style="background:var(--tag-product-bg);color:var(--tag-product-text);border-color:var(--tag-product-border)">Strong employer brand</span></div>
+    <div class="funnel-row"><div class="f-num">5</div><div class="f-body"><div class="f-label">IPO / Acquisition</div><div class="f-desc">Exit event. Flywire (Nasdaq), Glovo (acquired by Delivery Hero), Holded (acquired by Visma). Early employees realise equity — then often leave and re-enter the market. A key sourcing moment.</div></div><span class="f-badge" style="background:var(--red-bg);color:var(--red);border-color:var(--red-border)">Equity liquidity event</span></div>
+  </div>
+  <div class="subsec">BCN's reference tech companies</div>
+  <div class="companies-grid">
+    <div class="co-card"><span class="co-tag ct-marketplace">Marketplace</span><h4>Glovo</h4><p>Most influential BCN tech company ever. 500+ engineers. Acquired by Delivery Hero. Alumni are everywhere — the local benchmark for backend, mobile and data at scale.</p></div>
+    <div class="co-card"><span class="co-tag ct-b2c">B2C SaaS</span><h4>Typeform</h4><p>Forms and surveys SaaS. The local benchmark for product design and frontend craft. International team, strong engineering culture. Referenced constantly by BCN engineers.</p></div>
+    <div class="co-card"><span class="co-tag ct-b2b">B2B SaaS</span><h4>Factorial HR</h4><p>HR SaaS, Series C. One of BCN's fastest-growing startups. Strong culture of internal growth — many Senior engineers started there as juniors.</p></div>
+    <div class="co-card"><span class="co-tag ct-marketplace">Marketplace</span><h4>Wallapop</h4><p>C2C marketplace. Large data and mobile team. Benchmark for growth analytics, A/B testing and recommendation systems in BCN.</p></div>
+    <div class="co-card"><span class="co-tag ct-gaming">Gaming</span><h4>King</h4><p>Candy Crush maker. BCN's largest consumer tech employer. Major mobile and backend talent source. Acquired by Microsoft via Activision Blizzard.</p></div>
+    <div class="co-card"><span class="co-tag ct-fintech">Fintech</span><h4>Flywire</h4><p>International payments. Nasdaq-listed. Offices in BCN. The fintech benchmark. High engineering standards and a strong SRE culture.</p></div>
+    <div class="co-card"><span class="co-tag ct-data">AdTech / Data</span><h4>Criteo</h4><p>Paris HQ with a large BCN engineering office. Known for high-volume data engineering. A strong alumni pipeline for Data Engineers in BCN.</p></div>
+    <div class="co-card"><span class="co-tag ct-b2b">Deep Tech</span><h4>Seqera</h4><p>Bioinformatics SaaS. BCN's most prominent deep-tech startup. Series B. Strong in data pipelines for life sciences.</p></div>
+  </div>
+  <div class="subsec">European reference companies</div>
+  <div class="banner" style="margin-bottom:16px">Beyond BCN, these are the European companies that produce the strongest tech talent. Candidates with this experience relocating to Barcelona are worth prioritising — they bring international engineering standards to the local ecosystem.</div>
+  <div class="eu-grid">
+    <div class="eu-card"><span class="eu-flag">🇩🇪</span><h4>Zalando</h4><div class="eu-country">Berlin · Ecommerce</div><p>Europe's largest fashion platform. Strong platform engineering, data and microservices at massive scale.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇳🇱</span><h4>Booking.com</h4><div class="eu-country">Amsterdam · Travel</div><p>Famous for its A/B testing culture. Alumni are strong data and backend hires with real experimentation experience.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇩🇪</span><h4>N26</h4><div class="eu-country">Berlin · Fintech</div><p>Pan-European digital bank. Strong mobile and backend. Experience building regulated financial products at scale.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇬🇧</span><h4>Monzo / Revolut</h4><div class="eu-country">London · Fintech</div><p>UK challenger banks. Very high engineering bar. Revolut has a BCN office — alumni often relocate here directly.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇸🇪</span><h4>Spotify</h4><div class="eu-country">Stockholm · Music</div><p>Europe's most iconic consumer tech company. Famous squad model and engineering culture. Strong data, backend and mobile.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇳🇱</span><h4>Adyen</h4><div class="eu-country">Amsterdam · Fintech</div><p>Global payments platform. One of Europe's most technically respected companies. Alumni are excellent hires for any fintech role.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇫🇷</span><h4>BlaBlaCar</h4><div class="eu-country">Paris · Mobility</div><p>Europe's largest mobility marketplace. Very similar technical challenges to Glovo — alumni translate naturally into BCN's startup scene.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇩🇪</span><h4>Delivery Hero</h4><div class="eu-country">Berlin · Delivery</div><p>Glovo's parent company. Deep expertise in delivery marketplace engineering at global scale. Alumni already know Glovo's challenges.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇸🇪</span><h4>Klarna</h4><div class="eu-country">Stockholm · Fintech</div><p>Europe's most valuable fintech. Strong in backend, mobile and ML/fraud detection. Highly relevant for BCN's growing fintech scene.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇬🇧</span><h4>Wise</h4><div class="eu-country">London · Fintech</div><p>International money transfers. Strong engineering culture with backend reliability and compliance focus. Relevant for BCN payments companies.</p></div>
+    <div class="eu-card"><span class="eu-flag">🇩🇰</span><h4>Unity Technologies</h4><div class="eu-country">Copenhagen · Gaming</div><p>The world's leading game engine. Strong graphics, mobile and platform engineering. Excellent for BCN's gaming sector (King, Ubisoft BCN).</p></div>
+    <div class="eu-card"><span class="eu-flag">🇬🇧</span><h4>Deliveroo / Just Eat</h4><div class="eu-country">London · Delivery</div><p>UK delivery marketplace leaders. Very similar technical challenges to Glovo — marketplace dynamics, routing, real-time ops. Alumni integrate naturally into BCN.</p></div>
+  </div>
+</div>
+
+<!-- ═══ GLOSSARY ═══ -->
+<div class="section" id="glossary">
+  <div class="sec-header">
+    <div class="sec-title">Glossary</div>
+    <div class="sec-desc">Terms you'll hear in conversations with hiring managers, candidates and BCN startup founders. Type to filter.</div>
+  </div>
+  <input class="glos-search" type="text" placeholder="Search — e.g. 'API', 'churn', 'RAG', 'Kubernetes'..." oninput="filterGlossary(this.value)">
+  <div class="glos-grid" id="glosGrid">
+    <div class="glos-item"><h4>API</h4><p>The way two software systems communicate. Backends build them, frontends consume them. Think of it as a menu — the API lists what you can request without needing to know how it's made.</p></div>
+    <div class="glos-item"><h4>Agile / Scrum</h4><p>Working in 2-week cycles called sprints. Every BCN product company uses some version of this. Includes daily standups, sprint planning and retrospectives.</p></div>
+    <div class="glos-item"><h4>AI Agent</h4><p>AI that doesn't just chat — it takes actions. An agent has a goal, uses tools (browsers, CRMs, code executors) to achieve it and decides its own next steps. The highest-demand AI category in 2025–2026.</p></div>
+    <div class="glos-item"><h4>ARR / MRR</h4><p>Annual / Monthly Recurring Revenue. The most important SaaS metric. "€2M ARR" = €2M/year billed on subscriptions. ARR milestones trigger hiring waves.</p></div>
+    <div class="glos-item"><h4>Burn rate</h4><p>How much cash the company spends per month. 70–80% of a BCN startup's burn is salaries. Each senior hire adds ~€7–9k/month — hiring managers feel this directly.</p></div>
+    <div class="glos-item"><h4>Churn</h4><p>Percentage of customers cancelling per month. Healthy B2B SaaS targets below 1% monthly. High churn = product or service problem = often triggers urgent analytics hiring.</p></div>
+    <div class="glos-item"><h4>CI/CD</h4><p>Continuous Integration / Continuous Deployment. Code is automatically tested and deployed on every commit. Standard at all BCN scale-ups — absence is a red flag for senior DevOps candidates.</p></div>
+    <div class="glos-item"><h4>Cloud</h4><p>Renting servers over the internet (AWS, GCP, Azure) instead of owning hardware. AWS and GCP dominate in BCN. All startups use cloud exclusively.</p></div>
+    <div class="glos-item"><h4>Docker</h4><p>Packages an app with everything it needs to run consistently. Near-universal in BCN. A developer who hasn't used Docker is a concern for any production engineering role.</p></div>
+    <div class="glos-item"><h4>Fine-tuning</h4><p>Taking a pre-trained AI model and training it further on specific data. Makes a general model much better at one niche (legal, medical, your company's tone). Requires real ML expertise to do well.</p></div>
+    <div class="glos-item"><h4>IC (Individual Contributor)</h4><p>An engineer whose primary job is writing code, no direct reports. Senior ICs at BCN scale-ups now earn comparable salaries to Engineering Managers at the same level.</p></div>
+    <div class="glos-item"><h4>Kubernetes (K8s)</h4><p>Manages many Docker containers at scale. Real production K8s experience signals a DevOps candidate who has worked on serious systems, not just tutorials.</p></div>
+    <div class="glos-item"><h4>Laravel</h4><p>The most popular PHP web framework. Elegant, well-documented, used by thousands of BCN companies. Seeing Laravel on a CV doesn't mean legacy — it means the candidate knows a widely-used professional framework.</p></div>
+    <div class="glos-item"><h4>LLM</h4><p>Large Language Model — GPT-4, Claude, Gemini. The "brain" of modern AI applications. Understands and generates human language. When a JD mentions "LLM experience," they want someone who's built products on top of these models.</p></div>
+    <div class="glos-item"><h4>LTV / CAC</h4><p>LTV = total revenue from one customer over their lifetime. CAC = cost to acquire them. Healthy SaaS has LTV/CAC above 3. Below 1 = losing money on every customer — a fundamental red flag.</p></div>
+    <div class="glos-item"><h4>Manfred</h4><p>Spain's premium tech jobs platform (getmanfred.com). Better quality-to-noise than LinkedIn for senior BCN engineers. Profiles are often more candid about salary expectations.</p></div>
+    <div class="glos-item"><h4>Microservices</h4><p>Architecture where the app is split into many small independent services. Glovo is the local example. More scalable but harder to manage — signals a mature engineering organisation.</p></div>
+    <div class="glos-item"><h4>MLOps</h4><p>Machine Learning Operations — the practice of deploying, monitoring and maintaining ML models in production. A candidate who knows MLOps has taken models beyond the notebook. MLflow and W&B are the key tools.</p></div>
+    <div class="glos-item"><h4>NRR</h4><p>Net Revenue Retention. NRR above 100% = even losing some customers, the rest expand enough to compensate. A sign of an extremely healthy product.</p></div>
+    <div class="glos-item"><h4>OKRs</h4><p>Objectives and Key Results. A goal-setting framework. Standard at BCN scale-ups: Glovo, Typeform, Factorial all use it.</p></div>
+    <div class="glos-item"><h4>Open source</h4><p>Code freely available for anyone to use and contribute to. GitHub is where it lives. Active, maintained contributions are one of the strongest signals on a BCN engineering CV.</p></div>
+    <div class="glos-item"><h4>PLG (Product-Led Growth)</h4><p>The product itself acquires and retains users — no sales team needed. Typeform is BCN's clearest example. Requires strong onboarding and activation engineering.</p></div>
+    <div class="glos-item"><h4>Prompt engineering</h4><p>The practice of crafting effective instructions for AI models. Useful skill but not sufficient to be called an "AI engineer" — a real AI engineer understands the infrastructure and deployment, not just the prompts.</p></div>
+    <div class="glos-item"><h4>RAG (Retrieval-Augmented Generation)</h4><p>Giving an AI access to specific or private data so it doesn't "hallucinate" outdated info. Example: connecting an LLM to your company's internal docs. Very commonly requested in BCN AI job specs right now.</p></div>
+    <div class="glos-item"><h4>RSUs / Stock options</h4><p>Company shares given as compensation that vest over time. At BCN seed/Series A, options can be worth a lot — or nothing. Always explain the vesting cliff clearly to candidates.</p></div>
+    <div class="glos-item"><h4>Runway</h4><p>Months a startup can operate with its current cash. Short runway with no fundraise = risk signal for candidates. Always factor this into how you pitch early-stage roles.</p></div>
+    <div class="glos-item"><h4>SLA</h4><p>Service Level Agreement. "99.9% uptime" = down no more than 8.7 hours per year. Critical for B2B SaaS selling to enterprise clients who depend on the product daily.</p></div>
+    <div class="glos-item"><h4>SQL</h4><p>The standard language for querying databases. Non-negotiable for any data role. Weak SQL is a hard blocker regardless of other skills — there are no exceptions.</p></div>
+    <div class="glos-item"><h4>Symfony</h4><p>PHP's enterprise-grade framework. More structured and verbose than Laravel. Common at larger companies, government projects and any BCN company building with Drupal. Signals disciplined, architecturally-minded backend engineering.</p></div>
+    <div class="glos-item"><h4>Technical debt</h4><p>Code shortcuts from the past that slow future development. Every product has it. Senior engineers who proactively raise it in interviews are showing maturity — treat it as a positive signal.</p></div>
+    <div class="glos-item"><h4>Terraform</h4><p>Infrastructure as code — defining servers and networks in files. Standard for senior DevOps/Platform roles in BCN. Absence at senior level is a yellow flag.</p></div>
+    <div class="glos-item"><h4>Vector database</h4><p>A database that stores AI "embeddings" — numerical representations of text or images — for semantic search. Pinecone, Weaviate, Milvus. Seeing these on an AI CV is a strong signal of real RAG experience.</p></div>
+    <div class="glos-item"><h4>Vesting cliff</h4><p>Minimum time before receiving equity. Standard: 4-year vesting, 1-year cliff (nothing until month 12, then 25% at once). Always explain this clearly — most candidates misunderstand it.</p></div>
+    <div class="glos-item"><h4>22@ District</h4><p>Barcelona's innovation district in Poblenou. Home to Glovo, Typeform, Factorial, King, Wallapop and hundreds of startups. The geographic and cultural heart of BCN's tech ecosystem.</p></div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <span>Blu Selection</span> · BCN Tech Recruiting Guide · Internal use only · 2026 · Salary data: Qamyno Barcelona Salary Guide 2025
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{
+  const h=document.documentElement;
+  document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+});
+function showSection(id,btn){
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+document.querySelectorAll('.role-card').forEach(card=>{
+  card.addEventListener('click',function(){
+    const wasOpen=this.classList.contains('open');
+    document.querySelectorAll('.role-card').forEach(c=>c.classList.remove('open'));
+    if(!wasOpen) this.classList.add('open');
+  });
+});
+function filterRoles(cat,btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.role-card').forEach(card=>{
+    card.style.display=(cat==='all'||card.dataset.cat===cat)?'':'none';
+    if(card.style.display==='none') card.classList.remove('open');
+  });
+}
+function showStack(id,btn){
+  document.querySelectorAll('.stack-tab').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.stack-panel').forEach(p=>p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('stack-'+id).classList.add('active');
+}
+function filterGlossary(val){
+  const q=val.toLowerCase().trim();
+  document.querySelectorAll('.glos-item').forEach(item=>{
+    item.classList.toggle('hidden',q.length>0&&!item.textContent.toLowerCase().includes(q));
+  });
+}
+</script>
+</body>
+</html>
